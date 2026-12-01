@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-11-29",
-  "generated_at": "2026-11-29T19:36:31+00:00",
+  "as_of": "2026-11-30",
+  "generated_at": "2026-12-01T00:25:23+00:00",
   "units": [
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "101 Park Place",
       "in_market": 1,
       "unit": "Atlantic-1",
@@ -21,7 +21,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "101 Park Place",
       "in_market": 1,
       "unit": "Atlantic-2",
@@ -39,7 +39,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "101 Park Place",
       "in_market": 1,
       "unit": "Atlantic-3",
@@ -57,7 +57,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "101 Park Place",
       "in_market": 1,
       "unit": "Atlantic-4",
@@ -75,7 +75,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "101 Park Place",
       "in_market": 1,
       "unit": "Atlantic-5",
@@ -93,7 +93,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "101 Park Place",
       "in_market": 1,
       "unit": "Interstate-1",
@@ -237,7 +237,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Henry-1",
@@ -255,7 +255,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Henry-2",
@@ -273,7 +273,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Henry-3",
@@ -291,7 +291,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Henry-4",
@@ -309,7 +309,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Lockwood-1",
@@ -327,7 +327,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Tess-1",
@@ -345,7 +345,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Tess-2",
@@ -363,7 +363,25 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
+      "building": "121 Towne",
+      "in_market": 1,
+      "unit": "The Turner-1",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 787,
+      "asking_rent": 2600.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Blake-1",
@@ -381,7 +399,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Sargent-1",
@@ -399,7 +417,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Sargent-2",
@@ -417,7 +435,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Soref with Den-1",
@@ -435,7 +453,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Hobbs-1",
@@ -453,7 +471,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Hobbs-2",
@@ -471,7 +489,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Hobbs-3",
@@ -489,7 +507,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "121 Towne",
       "in_market": 1,
       "unit": "The Hobbs-4",
@@ -507,7 +525,25 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "1054",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 841,
+      "asking_rent": 3208.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "2/7/27",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "1253",
@@ -525,7 +561,25 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "1555",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 805,
+      "asking_rent": 2970.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "12/20/26",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "1858",
@@ -543,7 +597,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "254",
@@ -561,7 +615,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "321",
@@ -569,7 +623,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 657,
-      "asking_rent": 3052.0,
+      "asking_rent": 3053.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -579,7 +633,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "348",
@@ -587,7 +641,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 657,
-      "asking_rent": 3202.0,
+      "asking_rent": 3203.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -597,7 +651,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "753",
@@ -615,7 +669,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "1008",
@@ -623,7 +677,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1148,
-      "asking_rent": 4978.0,
+      "asking_rent": 4971.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -633,7 +687,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "1107",
@@ -641,7 +695,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1148,
-      "asking_rent": 4327.0,
+      "asking_rent": 4320.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -651,7 +705,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "121",
@@ -669,7 +723,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "1252",
@@ -677,7 +731,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1148,
-      "asking_rent": 4522.0,
+      "asking_rent": 4515.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -687,7 +741,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "1508",
@@ -695,7 +749,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1148,
-      "asking_rent": 5152.0,
+      "asking_rent": 5145.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -705,7 +759,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "1652",
@@ -713,7 +767,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1148,
-      "asking_rent": 4692.0,
+      "asking_rent": 4685.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -723,7 +777,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "1752",
@@ -731,7 +785,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1148,
-      "asking_rent": 4812.0,
+      "asking_rent": 4805.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -741,7 +795,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "1904",
@@ -749,7 +803,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1233,
-      "asking_rent": 4792.0,
+      "asking_rent": 4784.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -759,159 +813,15 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
-      "unit": "2204",
+      "unit": "205",
       "unit_type": "2BR",
       "beds": 2,
       "baths": 2.0,
       "sqft": 1233,
-      "asking_rent": 5272.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": null,
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Allure @ Harbor Point",
-      "in_market": 1,
-      "unit": "325",
-      "unit_type": "2BR",
-      "beds": 2,
-      "baths": 2.0,
-      "sqft": 998,
-      "asking_rent": 4270.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": null,
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Allure @ Harbor Point",
-      "in_market": 1,
-      "unit": "425",
-      "unit_type": "2BR",
-      "beds": 2,
-      "baths": 2.0,
-      "sqft": 998,
-      "asking_rent": 4310.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": null,
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Allure @ Harbor Point",
-      "in_market": 1,
-      "unit": "508",
-      "unit_type": "2BR",
-      "beds": 2,
-      "baths": 2.0,
-      "sqft": 1148,
-      "asking_rent": 4412.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": null,
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Allure @ Harbor Point",
-      "in_market": 1,
-      "unit": "558",
-      "unit_type": "2BR",
-      "beds": 2,
-      "baths": 2.0,
-      "sqft": 1040,
-      "asking_rent": 4156.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": "12/20/26",
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Allure @ Harbor Point",
-      "in_market": 1,
-      "unit": "803",
-      "unit_type": "2BR",
-      "beds": 2,
-      "baths": 2.0,
-      "sqft": 1233,
-      "asking_rent": 3822.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": "1/17/27",
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Allure @ Harbor Point",
-      "in_market": 1,
-      "unit": "804",
-      "unit_type": "2BR",
-      "beds": 2,
-      "baths": 2.0,
-      "sqft": 1233,
-      "asking_rent": 4352.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": "1/12/27",
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Allure @ Harbor Point",
-      "in_market": 1,
-      "unit": "1401",
-      "unit_type": "3BR",
-      "beds": 3,
-      "baths": 2.0,
-      "sqft": 1510,
-      "asking_rent": 5839.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": "1/15/27",
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Allure @ Harbor Point",
-      "in_market": 1,
-      "unit": "2201",
-      "unit_type": "3BR",
-      "beds": 3,
-      "baths": 2.0,
-      "sqft": 1510,
-      "asking_rent": 6414.0,
+      "asking_rent": 4715.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -921,7 +831,187 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "2060",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1354,
+      "asking_rent": 5515.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "2/3/27",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "2204",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1233,
+      "asking_rent": 5264.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "325",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 998,
+      "asking_rent": 4261.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "425",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 998,
+      "asking_rent": 4301.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "508",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1148,
+      "asking_rent": 4405.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "558",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1040,
+      "asking_rent": 4149.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "12/20/26",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "803",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1233,
+      "asking_rent": 3814.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "1/17/27",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "804",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1233,
+      "asking_rent": 4344.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "1/12/27",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "1401",
+      "unit_type": "3BR",
+      "beds": 3,
+      "baths": 2.0,
+      "sqft": 1510,
+      "asking_rent": 5816.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "1/15/27",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Allure @ Harbor Point",
+      "in_market": 1,
+      "unit": "2201",
+      "unit_type": "3BR",
+      "beds": 3,
+      "baths": 2.0,
+      "sqft": 1510,
+      "asking_rent": 6391.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "12/31/26",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "901",
@@ -929,17 +1019,17 @@
       "beds": 3,
       "baths": 2.0,
       "sqft": 1510,
-      "asking_rent": 5639.0,
+      "asking_rent": 5616.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
-      "available_date": "11/30/26",
+      "available_date": null,
       "data_flag": "",
       "conc_months": null,
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Allure @ Harbor Point",
       "in_market": 1,
       "unit": "303",
@@ -957,7 +1047,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "1010",
@@ -975,7 +1065,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "213",
@@ -993,7 +1083,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "226",
@@ -1001,7 +1091,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 714,
-      "asking_rent": 3241.0,
+      "asking_rent": 3242.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1011,7 +1101,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "402",
@@ -1023,13 +1113,13 @@
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
-      "available_date": "2/2/27",
+      "available_date": "2/27/27",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "426",
@@ -1037,7 +1127,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 714,
-      "asking_rent": 3271.0,
+      "asking_rent": 3272.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1047,7 +1137,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "509",
@@ -1055,7 +1145,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 889,
-      "asking_rent": 3446.0,
+      "asking_rent": 3447.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1065,7 +1155,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "1314",
@@ -1073,7 +1163,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1328,
-      "asking_rent": 6440.0,
+      "asking_rent": 6469.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1083,7 +1173,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "409",
@@ -1091,7 +1181,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1514,
-      "asking_rent": 5320.0,
+      "asking_rent": 5349.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1101,7 +1191,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "501",
@@ -1109,7 +1199,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1364,
-      "asking_rent": 5412.0,
+      "asking_rent": 5443.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1119,7 +1209,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "813",
@@ -1127,7 +1217,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1421,
-      "asking_rent": 6718.0,
+      "asking_rent": 6743.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1137,7 +1227,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Anthem @ Harbor Point",
       "in_market": 1,
       "unit": "914",
@@ -1145,7 +1235,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1328,
-      "asking_rent": 6109.0,
+      "asking_rent": 6138.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1389,7 +1479,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1308",
@@ -1397,7 +1487,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 701,
-      "asking_rent": 3355.0,
+      "asking_rent": 3347.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1407,25 +1497,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
-      "building": "Escape @ Harbor Point",
-      "in_market": 1,
-      "unit": "1355",
-      "unit_type": "1BR",
-      "beds": 1,
-      "baths": 1.0,
-      "sqft": 817,
-      "asking_rent": 3072.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": "1/29/27",
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1357",
@@ -1433,7 +1505,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 820,
-      "asking_rent": 3048.0,
+      "asking_rent": 3040.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1443,7 +1515,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1407",
@@ -1451,7 +1523,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 820,
-      "asking_rent": 3290.0,
+      "asking_rent": 3282.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1461,7 +1533,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1760",
@@ -1469,7 +1541,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 763,
-      "asking_rent": 3387.0,
+      "asking_rent": 3380.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1479,7 +1551,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1806",
@@ -1487,7 +1559,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 746,
-      "asking_rent": 3570.0,
+      "asking_rent": 3563.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1497,7 +1569,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1960",
@@ -1505,7 +1577,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 763,
-      "asking_rent": 3571.0,
+      "asking_rent": 3564.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1515,7 +1587,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "2056",
@@ -1523,7 +1595,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 746,
-      "asking_rent": 3680.0,
+      "asking_rent": 3673.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1533,7 +1605,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "2108",
@@ -1541,7 +1613,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 701,
-      "asking_rent": 3595.0,
+      "asking_rent": 3587.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1551,25 +1623,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
-      "building": "Escape @ Harbor Point",
-      "in_market": 1,
-      "unit": "2157",
-      "unit_type": "1BR",
-      "beds": 1,
-      "baths": 1.0,
-      "sqft": 684,
-      "asking_rent": 2877.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": null,
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "404",
@@ -1577,7 +1631,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 1156,
-      "asking_rent": 3876.0,
+      "asking_rent": 3868.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1587,7 +1641,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "554",
@@ -1595,7 +1649,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 792,
-      "asking_rent": 3118.0,
+      "asking_rent": 3111.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1605,7 +1659,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "608",
@@ -1613,7 +1667,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 701,
-      "asking_rent": 2980.0,
+      "asking_rent": 2972.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1623,7 +1677,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "906",
@@ -1631,7 +1685,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 746,
-      "asking_rent": 3290.0,
+      "asking_rent": 3283.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1641,7 +1695,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1062",
@@ -1649,7 +1703,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1136,
-      "asking_rent": 5900.0,
+      "asking_rent": 5899.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1659,7 +1713,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "156",
@@ -1667,7 +1721,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1457,
-      "asking_rent": 4691.0,
+      "asking_rent": 4690.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1677,7 +1731,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1652",
@@ -1685,7 +1739,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1136,
-      "asking_rent": 5258.0,
+      "asking_rent": 5257.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1695,7 +1749,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1659",
@@ -1713,7 +1767,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "1801",
@@ -1731,7 +1785,25 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
+      "building": "Escape @ Harbor Point",
+      "in_market": 1,
+      "unit": "2062",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1136,
+      "asking_rent": 6995.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "2/15/27",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "2201",
@@ -1749,7 +1821,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "501",
@@ -1767,7 +1839,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "602",
@@ -1775,7 +1847,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1136,
-      "asking_rent": 5074.0,
+      "asking_rent": 5073.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1785,7 +1857,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "702",
@@ -1793,7 +1865,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1136,
-      "asking_rent": 5100.0,
+      "asking_rent": 5099.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1803,7 +1875,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Escape @ Harbor Point",
       "in_market": 1,
       "unit": "902",
@@ -1811,7 +1883,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1136,
-      "asking_rent": 5255.0,
+      "asking_rent": 5254.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -1983,7 +2055,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Infinity Harbor Point",
       "in_market": 1,
       "unit": "A5-1",
@@ -2001,7 +2073,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Infinity Harbor Point",
       "in_market": 1,
       "unit": "B1-1",
@@ -2019,7 +2091,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Infinity Harbor Point",
       "in_market": 1,
       "unit": "B1-2",
@@ -2037,7 +2109,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Infinity Harbor Point",
       "in_market": 1,
       "unit": "B1-3",
@@ -2055,7 +2127,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Infinity Harbor Point",
       "in_market": 1,
       "unit": "B10-1",
@@ -2073,7 +2145,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Infinity Harbor Point",
       "in_market": 1,
       "unit": "B2-1",
@@ -2091,7 +2163,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Infinity Harbor Point",
       "in_market": 1,
       "unit": "B2-2",
@@ -2109,7 +2181,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1357",
@@ -2117,7 +2189,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 896,
-      "asking_rent": 2814.0,
+      "asking_rent": 2808.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2127,7 +2199,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1510",
@@ -2135,7 +2207,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 759,
-      "asking_rent": 2843.0,
+      "asking_rent": 2837.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2145,7 +2217,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1610",
@@ -2153,7 +2225,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 759,
-      "asking_rent": 2703.0,
+      "asking_rent": 2697.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2163,7 +2235,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1662",
@@ -2171,7 +2243,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 896,
-      "asking_rent": 2884.0,
+      "asking_rent": 2878.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2181,7 +2253,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "207",
@@ -2189,7 +2261,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 896,
-      "asking_rent": 2989.0,
+      "asking_rent": 2983.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2199,7 +2271,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "253",
@@ -2207,7 +2279,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 759,
-      "asking_rent": 3018.0,
+      "asking_rent": 3012.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2217,7 +2289,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "317",
@@ -2225,7 +2297,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 1081,
-      "asking_rent": 3330.0,
+      "asking_rent": 3324.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2235,7 +2307,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "354",
@@ -2243,7 +2315,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 759,
-      "asking_rent": 2778.0,
+      "asking_rent": 2772.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2253,7 +2325,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "420",
@@ -2261,7 +2333,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 759,
-      "asking_rent": 2872.0,
+      "asking_rent": 2866.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2271,7 +2343,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "721",
@@ -2279,7 +2351,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 812,
-      "asking_rent": 2768.0,
+      "asking_rent": 2762.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2289,7 +2361,25 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
+      "building": "NV @ Harbor Point",
+      "in_market": 1,
+      "unit": "803",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 759,
+      "asking_rent": 2772.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "2/6/27",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1052",
@@ -2297,7 +2387,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1109,
-      "asking_rent": 3711.0,
+      "asking_rent": 3700.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2307,7 +2397,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "106",
@@ -2315,7 +2405,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1310,
-      "asking_rent": 3912.0,
+      "asking_rent": 3898.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2325,7 +2415,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1061",
@@ -2333,7 +2423,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1109,
-      "asking_rent": 3636.0,
+      "asking_rent": 3625.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2343,7 +2433,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "107",
@@ -2351,7 +2441,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1310,
-      "asking_rent": 3912.0,
+      "asking_rent": 3898.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2361,7 +2451,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "115",
@@ -2369,7 +2459,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1310,
-      "asking_rent": 3862.0,
+      "asking_rent": 3848.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2379,7 +2469,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "116",
@@ -2387,7 +2477,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1310,
-      "asking_rent": 3862.0,
+      "asking_rent": 3848.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2397,7 +2487,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1261",
@@ -2405,7 +2495,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1109,
-      "asking_rent": 3676.0,
+      "asking_rent": 3665.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2415,7 +2505,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1361",
@@ -2423,7 +2513,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1109,
-      "asking_rent": 3696.0,
+      "asking_rent": 3685.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2433,7 +2523,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1458",
@@ -2441,7 +2531,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1109,
-      "asking_rent": 3440.0,
+      "asking_rent": 3429.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2451,7 +2541,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "1552",
@@ -2459,7 +2549,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1109,
-      "asking_rent": 3911.0,
+      "asking_rent": 3900.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2469,7 +2559,25 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
+      "building": "NV @ Harbor Point",
+      "in_market": 1,
+      "unit": "1658",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1109,
+      "asking_rent": 3770.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": "2/27/27",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
       "building": "NV @ Harbor Point",
       "in_market": 1,
       "unit": "303",
@@ -2477,6 +2585,78 @@
       "beds": 2,
       "baths": 1.0,
       "sqft": 1055,
+      "asking_rent": 3480.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "NV @ Harbor Point",
+      "in_market": 1,
+      "unit": "305",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1109,
+      "asking_rent": 3560.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Opus @ Harbor Point",
+      "in_market": 1,
+      "unit": "107",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 1150,
+      "asking_rent": 4217.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Opus @ Harbor Point",
+      "in_market": 1,
+      "unit": "223",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 840,
+      "asking_rent": 3461.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null
+    },
+    {
+      "snapshot_date": "2026-11-30",
+      "building": "Opus @ Harbor Point",
+      "in_market": 1,
+      "unit": "321",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 791,
       "asking_rent": 3491.0,
       "net_effective_rent": null,
       "price_basis": "asking",
@@ -2487,79 +2667,25 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
-      "building": "NV @ Harbor Point",
+      "snapshot_date": "2026-11-30",
+      "building": "Opus @ Harbor Point",
       "in_market": 1,
-      "unit": "305",
+      "unit": "1401",
       "unit_type": "2BR",
       "beds": 2,
       "baths": 2.0,
-      "sqft": 1109,
-      "asking_rent": 3571.0,
+      "sqft": 1300,
+      "asking_rent": 5700.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
-      "available_date": null,
+      "available_date": "1/28/27",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
-      "building": "Opus @ Harbor Point",
-      "in_market": 1,
-      "unit": "107",
-      "unit_type": "1BR",
-      "beds": 1,
-      "baths": 1.0,
-      "sqft": 1150,
-      "asking_rent": 4167.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": null,
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Opus @ Harbor Point",
-      "in_market": 1,
-      "unit": "223",
-      "unit_type": "1BR",
-      "beds": 1,
-      "baths": 1.0,
-      "sqft": 840,
-      "asking_rent": 3418.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": null,
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
-      "building": "Opus @ Harbor Point",
-      "in_market": 1,
-      "unit": "321",
-      "unit_type": "1BR",
-      "beds": 1,
-      "baths": 1.0,
-      "sqft": 791,
-      "asking_rent": 3447.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": null,
-      "available_date": null,
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null
-    },
-    {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Opus @ Harbor Point",
       "in_market": 1,
       "unit": "502",
@@ -2567,7 +2693,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1136,
-      "asking_rent": 5080.0,
+      "asking_rent": 5061.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
@@ -2577,7 +2703,7 @@
       "lease_months": null
     },
     {
-      "snapshot_date": "2026-11-29",
+      "snapshot_date": "2026-11-30",
       "building": "Opus @ Harbor Point",
       "in_market": 1,
       "unit": "514",
@@ -2585,7 +2711,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1460,
-      "asking_rent": 6954.0,
+      "asking_rent": 6934.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": null,
