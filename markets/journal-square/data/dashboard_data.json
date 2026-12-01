@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T19:39:36+00:00",
-  "as_of": "2026-11-29",
+  "generated_at": "2026-12-01T00:31:08+00:00",
+  "as_of": "2026-11-30",
   "buildings": [
     {
       "id": "baldwin_134",
@@ -352,7 +352,7 @@
       "address": "2935 John F Kennedy Blvd, Jersey City, NJ",
       "lat": 40.7340143,
       "lng": -74.0640563,
-      "phys_recorded": 54,
+      "phys_recorded": 55,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -364,12 +364,12 @@
       "method": "network_api",
       "source_url": "https://www.threejournalsquare.com/Floor-plans.aspx",
       "portal_url": "https://sightmap.com/embed/d7p1mrk2pkx",
-      "available_now": 13,
+      "available_now": 14,
       "concession_text": null,
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": null,
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "by_type": {
         "1BR": {
           "count": 8,
@@ -398,17 +398,17 @@
           "psf_n": 4
         },
         "Studio": {
-          "count": 1,
-          "asking_avg": 2640,
+          "count": 2,
+          "asking_avg": 2630,
           "net_avg": null,
           "sqft_avg": 496,
-          "asking_min": 2640,
+          "asking_min": 2620,
           "asking_max": 2640,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 63.87,
+          "asking_psf": 63.63,
           "net_psf": null,
-          "psf_n": 1
+          "psf_n": 2
         }
       },
       "history": [
@@ -1241,6 +1241,11 @@
           "date": "2026-11-29",
           "n": 13,
           "ne": 3480
+        },
+        {
+          "date": "2026-11-30",
+          "n": 14,
+          "ne": 3418
         }
       ]
     },
@@ -1268,7 +1273,7 @@
       "concession_pct": 0.0556,
       "conc_derived_pct": 0.0557,
       "submarket": null,
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "by_type": {
         "2BR": {
           "count": 1,
@@ -1879,6 +1884,11 @@
           "date": "2026-11-29",
           "n": 1,
           "ne": 3933
+        },
+        {
+          "date": "2026-11-30",
+          "n": 1,
+          "ne": 3933
         }
       ]
     },
@@ -1906,7 +1916,7 @@
       "concession_pct": 0.0769,
       "conc_derived_pct": 0.0769,
       "submarket": null,
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "by_type": {
         "1BR": {
           "count": 3,
@@ -2798,6 +2808,11 @@
           "date": "2026-11-29",
           "n": 13,
           "ne": 2800
+        },
+        {
+          "date": "2026-11-30",
+          "n": 13,
+          "ne": 2800
         }
       ]
     },
@@ -2820,12 +2835,12 @@
       "method": "dom_read",
       "source_url": "https://www.505summit.com/availability",
       "portal_url": null,
-      "available_now": 16,
+      "available_now": 15,
       "concession_text": "*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.",
       "concession_pct": 0.1042,
       "conc_derived_pct": 0.0925,
       "submarket": null,
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "by_type": {
         "1BR": {
           "count": 6,
@@ -2854,17 +2869,17 @@
           "psf_n": 7
         },
         "Studio": {
-          "count": 3,
-          "asking_avg": 3229,
-          "net_avg": 2932,
-          "sqft_avg": 535,
+          "count": 2,
+          "asking_avg": 3218,
+          "net_avg": 2922,
+          "sqft_avg": 491,
           "asking_min": 3126,
           "asking_max": 3311,
           "net_min": 2838,
           "net_max": 3006,
-          "asking_psf": 73.95,
-          "net_psf": 67.14,
-          "psf_n": 3
+          "asking_psf": 79.61,
+          "net_psf": 72.27,
+          "psf_n": 2
         }
       },
       "history": [
@@ -3732,6 +3747,11 @@
           "date": "2026-11-29",
           "n": 16,
           "ne": 4112
+        },
+        {
+          "date": "2026-11-30",
+          "n": 15,
+          "ne": 4190
         }
       ]
     },
@@ -4236,7 +4256,7 @@
       "concession_pct": 0.0833,
       "conc_derived_pct": 0.0835,
       "submarket": null,
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "by_type": {
         "1BR": {
           "count": 6,
@@ -5143,6 +5163,11 @@
           "date": "2026-11-29",
           "n": 9,
           "ne": 3410
+        },
+        {
+          "date": "2026-11-30",
+          "n": 9,
+          "ne": 3410
         }
       ]
     },
@@ -5170,15 +5195,15 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": null,
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "by_type": {
         "1BR": {
           "count": 8,
-          "asking_avg": 3320,
+          "asking_avg": 3343,
           "net_avg": 2745,
           "sqft_avg": null,
-          "asking_min": 3145,
-          "asking_max": 3495,
+          "asking_min": 3195,
+          "asking_max": 3465,
           "net_min": 2745,
           "net_max": 2745,
           "asking_psf": null,
@@ -5200,11 +5225,11 @@
         },
         "Studio": {
           "count": 5,
-          "asking_avg": 2969,
+          "asking_avg": 2973,
           "net_avg": null,
           "sqft_avg": null,
-          "asking_min": 2935,
-          "asking_max": 2995,
+          "asking_min": 2925,
+          "asking_max": 3015,
           "net_min": null,
           "net_max": null,
           "asking_psf": null,
@@ -6077,6 +6102,11 @@
           "date": "2026-11-29",
           "n": 14,
           "ne": 3180
+        },
+        {
+          "date": "2026-11-30",
+          "n": 14,
+          "ne": 3191
         }
       ]
     },
@@ -6087,7 +6117,7 @@
       "address": "615 Pavonia Ave, Jersey City, NJ",
       "lat": 40.732315,
       "lng": -74.060474,
-      "phys_recorded": 264,
+      "phys_recorded": 265,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -6104,31 +6134,31 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": null,
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "by_type": {
         "1BR": {
           "count": 14,
-          "asking_avg": 3461,
+          "asking_avg": 3399,
           "net_avg": null,
-          "sqft_avg": 671,
-          "asking_min": 3040,
-          "asking_max": 3875,
+          "sqft_avg": 660,
+          "asking_min": 3035,
+          "asking_max": 3815,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 62.46,
+          "asking_psf": 62.32,
           "net_psf": null,
           "psf_n": 14
         },
         "2BR": {
           "count": 12,
-          "asking_avg": 5020,
+          "asking_avg": 5032,
           "net_avg": null,
-          "sqft_avg": 1030,
+          "sqft_avg": 1033,
           "asking_min": 4590,
-          "asking_max": 5295,
+          "asking_max": 5310,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 58.51,
+          "asking_psf": 58.45,
           "net_psf": null,
           "psf_n": 12
         },
@@ -6147,14 +6177,14 @@
         },
         "Studio": {
           "count": 12,
-          "asking_avg": 2956,
+          "asking_avg": 2954,
           "net_avg": null,
-          "sqft_avg": 515,
-          "asking_min": 2745,
-          "asking_max": 3160,
+          "sqft_avg": 513,
+          "asking_min": 2750,
+          "asking_max": 3155,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 69.66,
+          "asking_psf": 69.83,
           "net_psf": null,
           "psf_n": 12
         }
@@ -7019,6 +7049,11 @@
           "date": "2026-11-29",
           "n": 39,
           "ne": 3868
+        },
+        {
+          "date": "2026-11-30",
+          "n": 39,
+          "ne": 3849
         }
       ]
     },
@@ -8121,7 +8156,7 @@
       "concession_pct": 0.0909,
       "conc_derived_pct": 0.0909,
       "submarket": null,
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "by_type": {
         "1BR": {
           "count": 7,
@@ -9041,6 +9076,11 @@
           "date": "2026-11-29",
           "n": 17,
           "ne": 3513
+        },
+        {
+          "date": "2026-11-30",
+          "n": 17,
+          "ne": 3513
         }
       ]
     },
@@ -9068,7 +9108,7 @@
       "concession_pct": 0.1,
       "conc_derived_pct": 0.1001,
       "submarket": null,
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "by_type": {
         "1BR": {
           "count": 35,
@@ -9986,6 +10026,11 @@
         },
         {
           "date": "2026-11-29",
+          "n": 71,
+          "ne": 3767
+        },
+        {
+          "date": "2026-11-30",
           "n": 71,
           "ne": 3767
         }
@@ -14317,6 +14362,31 @@
       "note": "Auto from daily ingest.",
       "all_asking": 3912.0,
       "all_net": 3644.0
+    },
+    {
+      "date": "2026-11-30",
+      "total_available": 193,
+      "by_type": {
+        "1BR": {
+          "asking": 3673.0,
+          "net": 3459.0
+        },
+        "2BR": {
+          "asking": 5352.0,
+          "net": 5117.0
+        },
+        "3BR": {
+          "asking": 6625.0,
+          "net": 5960.0
+        },
+        "Studio": {
+          "asking": 3139.0,
+          "net": 2931.0
+        }
+      },
+      "note": "Auto from daily ingest.",
+      "all_asking": 3906.0,
+      "all_net": 3649.0
     }
   ],
   "unit_mix": [
@@ -14516,7 +14586,7 @@
   "avg_unit_sf": [
     {
       "t": "Studio",
-      "n": 429,
+      "n": 430,
       "avg_sqft": 475.0,
       "min_sqft": 374,
       "max_sqft": 660
@@ -14530,7 +14600,7 @@
     },
     {
       "t": "2BR",
-      "n": 179,
+      "n": 180,
       "avg_sqft": 1027.0,
       "min_sqft": 805,
       "max_sqft": 1415
@@ -14544,13 +14614,13 @@
     }
   ],
   "data_quality": {
-    "checked_at": "2026-11-29T19:39:36+00:00",
+    "checked_at": "2026-12-01T00:31:08+00:00",
     "errors": [],
     "warnings": [
-      "134 Baldwin: no listings captured on 2026-11-29 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "55 Jordan: no listings captured on 2026-11-29 (last seen 2026-09-01) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "MetroVue: no listings captured on 2026-11-29 (last seen 2026-11-06) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Orchard: no listings captured on 2026-11-29 (last seen 2026-07-24) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log)."
+      "134 Baldwin: no listings captured on 2026-11-30 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "55 Jordan: no listings captured on 2026-11-30 (last seen 2026-09-01) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "MetroVue: no listings captured on 2026-11-30 (last seen 2026-11-06) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Orchard: no listings captured on 2026-11-30 (last seen 2026-07-24) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log)."
     ],
     "quarantined_units": 0,
     "policy": "Units failing hard invariants (net > asking, implausible rents) are excluded from every average and listed as errors."
