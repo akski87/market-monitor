@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:25:23+00:00",
+  "generated_at": "2026-12-02T09:29:08+00:00",
   "buildings": [
     {
       "id": "beacon_hp",
@@ -2716,6 +2716,12 @@
         },
         {
           "unit": "The Tess-2",
+          "beds": 1,
+          "baths": 1.0,
+          "sqft": 683
+        },
+        {
+          "unit": "The Tess-3",
           "beds": 1,
           "baths": 1.0,
           "sqft": 683
