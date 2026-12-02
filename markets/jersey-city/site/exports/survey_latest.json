@@ -1,39 +1,39 @@
 {
-  "as_of": "2026-11-30",
-  "generated_at": "2026-12-01T00:24:33+00:00",
+  "as_of": "2026-12-02",
+  "generated_at": "2026-12-02T09:28:26+00:00",
   "survey": [
     {
       "unit_type": "Studio",
-      "units_available": 118,
-      "asking_avg": 3000,
+      "units_available": 121,
+      "asking_avg": 2997,
       "asking_min": 1733.0,
       "asking_max": 6155.0,
-      "net_eff_avg": 2979,
-      "avg_sqft": 490,
-      "asking_psf": 73.47,
-      "net_eff_psf": 72.96
+      "net_eff_avg": 2968,
+      "avg_sqft": 488,
+      "asking_psf": 73.7,
+      "net_eff_psf": 72.98
     },
     {
       "unit_type": "1BR",
-      "units_available": 234,
-      "asking_avg": 3578,
+      "units_available": 228,
+      "asking_avg": 3591,
       "asking_min": 2242.0,
       "asking_max": 5940.0,
-      "net_eff_avg": 3537,
-      "avg_sqft": 726,
-      "asking_psf": 59.14,
-      "net_eff_psf": 58.46
+      "net_eff_avg": 3573,
+      "avg_sqft": 728,
+      "asking_psf": 59.19,
+      "net_eff_psf": 58.9
     },
     {
       "unit_type": "2BR",
       "units_available": 147,
-      "asking_avg": 5039,
+      "asking_avg": 5050,
       "asking_min": 2765.0,
       "asking_max": 10015.0,
-      "net_eff_avg": 5049,
-      "avg_sqft": 1107,
-      "asking_psf": 54.62,
-      "net_eff_psf": 54.73
+      "net_eff_avg": 5035,
+      "avg_sqft": 1103,
+      "asking_psf": 54.94,
+      "net_eff_psf": 54.78
     },
     {
       "unit_type": "3BR",
@@ -48,14 +48,14 @@
     },
     {
       "unit_type": "All",
-      "units_available": 520,
-      "asking_avg": 4003,
+      "units_available": 517,
+      "asking_avg": 4008,
       "asking_min": 1733.0,
       "asking_max": 12185.0,
-      "net_eff_avg": 3721,
-      "avg_sqft": 821,
-      "asking_psf": 58.51,
-      "net_eff_psf": 54.39
+      "net_eff_avg": 3734,
+      "avg_sqft": 818,
+      "asking_psf": 58.8,
+      "net_eff_psf": 54.78
     }
   ]
 }
