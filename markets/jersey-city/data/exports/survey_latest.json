@@ -1,61 +1,61 @@
 {
-  "as_of": "2026-12-02",
-  "generated_at": "2026-12-02T09:28:26+00:00",
+  "as_of": "2026-12-03",
+  "generated_at": "2026-12-03T13:53:43+00:00",
   "survey": [
     {
       "unit_type": "Studio",
-      "units_available": 121,
-      "asking_avg": 2997,
+      "units_available": 123,
+      "asking_avg": 2998,
       "asking_min": 1733.0,
       "asking_max": 6155.0,
-      "net_eff_avg": 2968,
-      "avg_sqft": 488,
-      "asking_psf": 73.7,
-      "net_eff_psf": 72.98
+      "net_eff_avg": 2963,
+      "avg_sqft": 485,
+      "asking_psf": 74.18,
+      "net_eff_psf": 73.31
     },
     {
       "unit_type": "1BR",
-      "units_available": 228,
-      "asking_avg": 3591,
+      "units_available": 230,
+      "asking_avg": 3589,
       "asking_min": 2242.0,
       "asking_max": 5940.0,
-      "net_eff_avg": 3573,
-      "avg_sqft": 728,
-      "asking_psf": 59.19,
-      "net_eff_psf": 58.9
+      "net_eff_avg": 3562,
+      "avg_sqft": 726,
+      "asking_psf": 59.32,
+      "net_eff_psf": 58.88
     },
     {
       "unit_type": "2BR",
-      "units_available": 147,
-      "asking_avg": 5050,
+      "units_available": 146,
+      "asking_avg": 5049,
       "asking_min": 2765.0,
       "asking_max": 10015.0,
-      "net_eff_avg": 5035,
-      "avg_sqft": 1103,
-      "asking_psf": 54.94,
-      "net_eff_psf": 54.78
+      "net_eff_avg": 5050,
+      "avg_sqft": 1104,
+      "asking_psf": 54.88,
+      "net_eff_psf": 54.89
     },
     {
       "unit_type": "3BR",
-      "units_available": 21,
-      "asking_avg": 7119,
+      "units_available": 22,
+      "asking_avg": 7061,
       "asking_min": 3100.0,
       "asking_max": 12185.0,
       "net_eff_avg": 5852,
-      "avg_sqft": 1491,
-      "asking_psf": 57.3,
-      "net_eff_psf": 47.1
+      "avg_sqft": 1477,
+      "asking_psf": 57.37,
+      "net_eff_psf": 47.55
     },
     {
       "unit_type": "All",
-      "units_available": 517,
-      "asking_avg": 4008,
+      "units_available": 521,
+      "asking_avg": 4003,
       "asking_min": 1733.0,
       "asking_max": 12185.0,
-      "net_eff_avg": 3734,
-      "avg_sqft": 818,
-      "asking_psf": 58.8,
-      "net_eff_psf": 54.78
+      "net_eff_avg": 3708,
+      "avg_sqft": 815,
+      "asking_psf": 58.94,
+      "net_eff_psf": 54.6
     }
   ]
 }
