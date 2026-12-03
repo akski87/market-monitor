@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:32:16+00:00",
+  "generated_at": "2026-12-03T13:57:46+00:00",
   "buildings": [
     {
       "id": "urby",
@@ -316,6 +316,12 @@
           "unit": "2014",
           "beds": 2,
           "baths": 2,
+          "sqft": null
+        },
+        {
+          "unit": "2016",
+          "beds": 1,
+          "baths": 1.0,
           "sqft": null
         },
         {
@@ -2421,6 +2427,12 @@
           "sqft": 524
         },
         {
+          "unit": "0713",
+          "beds": 1,
+          "baths": 1.0,
+          "sqft": 693
+        },
+        {
           "unit": "0803",
           "beds": 3,
           "baths": 2.0,
@@ -4114,6 +4126,12 @@
         },
         {
           "unit": "4215N",
+          "beds": 0,
+          "baths": 1.0,
+          "sqft": 410
+        },
+        {
+          "unit": "4215S",
           "beds": 0,
           "baths": 1.0,
           "sqft": 410
