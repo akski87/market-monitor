@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:53:43+00:00",
+  "generated_at": "2026-12-04T19:56:57+00:00",
   "timeseries": [
     {
       "date": "2026-06-08",
@@ -2435,6 +2435,20 @@
       "2br_asking": 5229.0,
       "2br_net_eff": 5118.0,
       "3br_asking": 6466.0,
+      "3br_net_eff": 5960.0
+    },
+    {
+      "date": "2026-12-04",
+      "total_available": 211,
+      "all_asking": 3783.0,
+      "all_net_eff": 3611.0,
+      "studio_asking": 3055.0,
+      "studio_net_eff": 2915.0,
+      "1br_asking": 3566.0,
+      "1br_net_eff": 3476.0,
+      "2br_asking": 5188.0,
+      "2br_net_eff": 5129.0,
+      "3br_asking": 6462.0,
       "3br_net_eff": 5960.0
     }
   ]
