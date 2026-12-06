@@ -1,12 +1,12 @@
 {
   "study": "Journal Square (Jersey City, NJ) Class A multifamily market monitor",
-  "as_of": "2026-12-05",
-  "generated_at": "2026-12-05T19:33:51+00:00",
+  "as_of": "2026-12-06",
+  "generated_at": "2026-12-06T19:34:09+00:00",
   "files": {
     "units_latest": {
       "csv": "exports/units_latest.csv",
       "json": "exports/units_latest.json",
-      "rows": 188,
+      "rows": 189,
       "desc": "Every available unit at each building's latest pull."
     },
     "survey_latest": {
@@ -18,7 +18,7 @@
     "timeseries": {
       "csv": "exports/timeseries.csv",
       "json": "exports/timeseries.json",
-      "rows": 145,
+      "rows": 146,
       "desc": "One row per snapshot date for trend-over-time."
     },
     "units_12mo": {
