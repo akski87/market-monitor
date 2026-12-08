@@ -1,61 +1,61 @@
 {
-  "as_of": "2026-12-07",
-  "generated_at": "2026-12-08T00:54:20+00:00",
+  "as_of": "2026-12-08",
+  "generated_at": "2026-12-08T22:45:34+00:00",
   "survey": [
     {
       "unit_type": "Studio",
       "units_available": 76,
-      "asking_avg": 3099,
+      "asking_avg": 3102,
       "asking_min": 2200.0,
       "asking_max": 3656.0,
-      "net_eff_avg": 2934,
+      "net_eff_avg": 2937,
       "avg_sqft": 471,
-      "asking_psf": 78.96,
-      "net_eff_psf": 74.75
+      "asking_psf": 79.03,
+      "net_eff_psf": 74.83
     },
     {
       "unit_type": "1BR",
-      "units_available": 113,
-      "asking_avg": 3539,
+      "units_available": 114,
+      "asking_avg": 3535,
       "asking_min": 2500.0,
       "asking_max": 4576.0,
-      "net_eff_avg": 3485,
-      "avg_sqft": 690,
-      "asking_psf": 61.55,
-      "net_eff_psf": 60.61
+      "net_eff_avg": 3487,
+      "avg_sqft": 691,
+      "asking_psf": 61.39,
+      "net_eff_psf": 60.56
     },
     {
       "unit_type": "2BR",
       "units_available": 47,
-      "asking_avg": 5096,
+      "asking_avg": 5085,
       "asking_min": 3175.0,
       "asking_max": 6896.0,
       "net_eff_avg": 5155,
       "avg_sqft": 1051,
-      "asking_psf": 58.18,
+      "asking_psf": 58.06,
       "net_eff_psf": 58.86
     },
     {
       "unit_type": "3BR",
       "units_available": 6,
-      "asking_avg": 5894,
+      "asking_avg": 5891,
       "asking_min": 3100.0,
       "asking_max": 7500.0,
       "net_eff_avg": 5960,
       "avg_sqft": 1309,
-      "asking_psf": 54.03,
+      "asking_psf": 54.0,
       "net_eff_psf": 54.64
     },
     {
       "unit_type": "All",
-      "units_available": 242,
-      "asking_avg": 3762,
+      "units_available": 243,
+      "asking_avg": 3758,
       "asking_min": 2200.0,
       "asking_max": 7500.0,
-      "net_eff_avg": 3618,
+      "net_eff_avg": 3619,
       "avg_sqft": 716,
-      "asking_psf": 63.05,
-      "net_eff_psf": 60.64
+      "asking_psf": 62.98,
+      "net_eff_psf": 60.65
     }
   ]
 }
