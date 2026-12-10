@@ -1,61 +1,61 @@
 {
-  "as_of": "2026-12-08",
-  "generated_at": "2026-12-08T22:45:34+00:00",
+  "as_of": "2026-12-09",
+  "generated_at": "2026-12-10T01:52:54+00:00",
   "survey": [
     {
       "unit_type": "Studio",
       "units_available": 76,
-      "asking_avg": 3102,
+      "asking_avg": 3103,
       "asking_min": 2200.0,
       "asking_max": 3656.0,
       "net_eff_avg": 2937,
       "avg_sqft": 471,
-      "asking_psf": 79.03,
+      "asking_psf": 79.06,
       "net_eff_psf": 74.83
     },
     {
       "unit_type": "1BR",
-      "units_available": 114,
-      "asking_avg": 3535,
+      "units_available": 113,
+      "asking_avg": 3524,
       "asking_min": 2500.0,
       "asking_max": 4576.0,
-      "net_eff_avg": 3487,
-      "avg_sqft": 691,
-      "asking_psf": 61.39,
-      "net_eff_psf": 60.56
+      "net_eff_avg": 3489,
+      "avg_sqft": 690,
+      "asking_psf": 61.29,
+      "net_eff_psf": 60.68
     },
     {
       "unit_type": "2BR",
       "units_available": 47,
-      "asking_avg": 5085,
+      "asking_avg": 5081,
       "asking_min": 3175.0,
       "asking_max": 6896.0,
       "net_eff_avg": 5155,
-      "avg_sqft": 1051,
-      "asking_psf": 58.06,
-      "net_eff_psf": 58.86
+      "avg_sqft": 1050,
+      "asking_psf": 58.07,
+      "net_eff_psf": 58.91
     },
     {
       "unit_type": "3BR",
-      "units_available": 6,
-      "asking_avg": 5891,
+      "units_available": 7,
+      "asking_avg": 5849,
       "asking_min": 3100.0,
       "asking_max": 7500.0,
       "net_eff_avg": 5960,
-      "avg_sqft": 1309,
-      "asking_psf": 54.0,
-      "net_eff_psf": 54.64
+      "avg_sqft": 1279,
+      "asking_psf": 54.88,
+      "net_eff_psf": 55.92
     },
     {
       "unit_type": "All",
       "units_available": 243,
-      "asking_avg": 3758,
+      "asking_avg": 3761,
       "asking_min": 2200.0,
       "asking_max": 7500.0,
-      "net_eff_avg": 3619,
-      "avg_sqft": 716,
-      "asking_psf": 62.98,
-      "net_eff_psf": 60.65
+      "net_eff_avg": 3621,
+      "avg_sqft": 718,
+      "asking_psf": 62.86,
+      "net_eff_psf": 60.52
     }
   ]
 }
