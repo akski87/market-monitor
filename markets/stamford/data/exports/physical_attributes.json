@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:21:28+00:00",
+  "generated_at": "2026-12-14T02:42:55+00:00",
   "buildings": [
     {
       "id": "beacon_hp",
@@ -2715,6 +2715,12 @@
           "sqft": 580
         },
         {
+          "unit": "The Hobbs-5",
+          "beds": 0,
+          "baths": 1.0,
+          "sqft": 580
+        },
+        {
           "unit": "The Lockwood-1",
           "beds": 1,
           "baths": 1.5,
@@ -2752,6 +2758,12 @@
         },
         {
           "unit": "The Segal-1",
+          "beds": 2,
+          "baths": 2.0,
+          "sqft": 1152
+        },
+        {
+          "unit": "The Segal-2",
           "beds": 2,
           "baths": 2.0,
           "sqft": 1152
