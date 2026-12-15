@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:42:55+00:00",
+  "generated_at": "2026-12-15T08:59:47+00:00",
   "buildings": [
     {
       "id": "beacon_hp",
@@ -593,6 +593,12 @@
           "beds": 1,
           "baths": 1.0,
           "sqft": 759
+        },
+        {
+          "unit": "405",
+          "beds": 2,
+          "baths": 2.0,
+          "sqft": 1109
         },
         {
           "unit": "417",
@@ -2037,6 +2043,12 @@
           "sqft": 660
         },
         {
+          "unit": "555",
+          "beds": 1,
+          "baths": 1.0,
+          "sqft": 805
+        },
+        {
           "unit": "558",
           "beds": 2,
           "baths": 2.0,
@@ -2870,6 +2882,12 @@
         },
         {
           "unit": "Fairfield-1",
+          "beds": 1,
+          "baths": 1.0,
+          "sqft": 552
+        },
+        {
+          "unit": "Fairfield-2",
           "beds": 1,
           "baths": 1.0,
           "sqft": 552
