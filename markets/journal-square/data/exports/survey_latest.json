@@ -1,61 +1,61 @@
 {
-  "as_of": "2026-12-15",
-  "generated_at": "2026-12-15T09:03:01+00:00",
+  "as_of": "2026-12-16",
+  "generated_at": "2026-12-16T05:20:25+00:00",
   "survey": [
     {
       "unit_type": "Studio",
-      "units_available": 77,
+      "units_available": 75,
       "asking_avg": 3108,
       "asking_min": 2200.0,
       "asking_max": 3656.0,
       "net_eff_avg": 2935,
-      "avg_sqft": 479,
-      "asking_psf": 77.86,
-      "net_eff_psf": 73.53
+      "avg_sqft": 484,
+      "asking_psf": 77.06,
+      "net_eff_psf": 72.77
     },
     {
       "unit_type": "1BR",
       "units_available": 109,
-      "asking_avg": 3535,
+      "asking_avg": 3540,
       "asking_min": 2500.0,
       "asking_max": 4576.0,
-      "net_eff_avg": 3478,
+      "net_eff_avg": 3484,
       "avg_sqft": 689,
-      "asking_psf": 61.57,
-      "net_eff_psf": 60.57
+      "asking_psf": 61.65,
+      "net_eff_psf": 60.68
     },
     {
       "unit_type": "2BR",
       "units_available": 45,
-      "asking_avg": 5068,
+      "asking_avg": 5078,
       "asking_min": 3175.0,
       "asking_max": 6896.0,
-      "net_eff_avg": 5177,
-      "avg_sqft": 1053,
-      "asking_psf": 57.75,
-      "net_eff_psf": 59.0
+      "net_eff_avg": 5132,
+      "avg_sqft": 1049,
+      "asking_psf": 58.09,
+      "net_eff_psf": 58.71
     },
     {
       "unit_type": "3BR",
       "units_available": 8,
-      "asking_avg": 5960,
+      "asking_avg": 5964,
       "asking_min": 3100.0,
       "asking_max": 7500.0,
       "net_eff_avg": 5960,
       "avg_sqft": 1302,
-      "asking_psf": 54.93,
+      "asking_psf": 54.97,
       "net_eff_psf": 54.93
     },
     {
       "unit_type": "All",
-      "units_available": 239,
-      "asking_avg": 3770,
+      "units_available": 237,
+      "asking_avg": 3774,
       "asking_min": 2200.0,
       "asking_max": 7500.0,
-      "net_eff_avg": 3598,
+      "net_eff_avg": 3609,
       "avg_sqft": 721,
-      "asking_psf": 62.75,
-      "net_eff_psf": 59.88
+      "asking_psf": 62.81,
+      "net_eff_psf": 60.07
     }
   ]
 }
