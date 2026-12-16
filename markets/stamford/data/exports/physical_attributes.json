@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:59:47+00:00",
+  "generated_at": "2026-12-16T05:17:13+00:00",
   "buildings": [
     {
       "id": "beacon_hp",
@@ -2728,6 +2728,12 @@
         },
         {
           "unit": "The Hobbs-5",
+          "beds": 0,
+          "baths": 1.0,
+          "sqft": 580
+        },
+        {
+          "unit": "The Hobbs-6",
           "beds": 0,
           "baths": 1.0,
           "sqft": 580
