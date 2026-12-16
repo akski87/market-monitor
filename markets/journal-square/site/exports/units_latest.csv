@@ -31,6 +31,7 @@ snapshot_date,building,in_market,unit,unit_type,beds,baths,sqft,asking_rent,net_
 2026-12-16,413 Summit,1,808,Studio,0,1.0,,2968.0,2740.0,net+derived_gross,Now offering ONE MONTH FREE on a 13-Month Lease!,,,1,13
 2026-12-16,413 Summit,1,812,Studio,0,1.0,,2432.0,2245.0,net+derived_gross,Now offering ONE MONTH FREE on a 13-Month Lease!,,,1,13
 2026-12-16,505 Summit,1,0808,1BR,1,1.0,630,3621.0,3287.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
+2026-12-16,505 Summit,1,2404,1BR,1,1.0,695,3536.0,3210.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
 2026-12-16,505 Summit,1,2804,1BR,1,1.0,717,3696.0,3355.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
 2026-12-16,505 Summit,1,3904,1BR,1,1.0,717,3806.0,3455.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
 2026-12-16,505 Summit,1,4310,1BR,1,1.0,570,3746.0,3400.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
@@ -41,6 +42,7 @@ snapshot_date,building,in_market,unit,unit_type,beds,baths,sqft,asking_rent,net_
 2026-12-16,505 Summit,1,4101,2BR,2,2.0,1141,5706.0,5176.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
 2026-12-16,505 Summit,1,4201,2BR,2,2.0,1141,5726.0,5195.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
 2026-12-16,505 Summit,1,4301,2BR,2,2.0,1141,5746.0,5213.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
+2026-12-16,505 Summit,1,2902,Studio,0,1.0,638,3391.0,3078.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
 2026-12-16,505 Summit,1,3403,Studio,0,1.0,623,3251.0,2952.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
 2026-12-16,505 Summit,1,3605,Studio,0,1.0,552,3311.0,3006.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
 2026-12-16,505 Summit,1,4305,Studio,0,1.0,554,3311.0,3006.0,both,*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.,,,2.5,24
@@ -65,56 +67,57 @@ snapshot_date,building,in_market,unit,unit_type,beds,baths,sqft,asking_rent,net_
 2026-12-16,Journal Square Urby,1,1716,1BR,1,1.0,,3385.0,,asking,* Price includes concessions.,02/03/2027,,,
 2026-12-16,Journal Square Urby,1,2016,1BR,1,1.0,,,3215.0,net_effective,* Price includes concessions.,Now,,,
 2026-12-16,Journal Square Urby,1,411,1BR,1,1.0,,3195.0,,asking,* Price includes concessions.,12/17/2026,,,
-2026-12-16,Journal Square Urby,1,1112,2BR,2,2.0,,,4130.0,net_effective,* Price includes concessions.,Now,,,
+2026-12-16,Journal Square Urby,1,1112,2BR,2,2.0,,,4720.0,net_effective,* Price includes concessions.,Now,,,
+2026-12-16,Journal Square Urby,1,1114,2BR,2,2.0,,4535.0,,asking,* Price includes concessions.,03/03/2027,,,
 2026-12-16,Journal Square Urby,1,2114,2BR,2,2.0,,4575.0,,asking,* Price includes concessions.,02/17/2027,,,
-2026-12-16,Journal Square Urby,1,1301,Studio,0,1.0,,3025.0,,asking,* Price includes concessions.,01/26/2027,,,
+2026-12-16,Journal Square Urby,1,1301,Studio,0,1.0,,2975.0,,asking,* Price includes concessions.,01/26/2027,,,
 2026-12-16,Journal Square Urby,1,2215,Studio,0,1.0,,2985.0,,asking,* Price includes concessions.,02/19/2027,,,
-2026-12-16,Journal Square Urby,1,501,Studio,0,1.0,,3005.0,,asking,* Price includes concessions.,02/27/2027,,,
+2026-12-16,Journal Square Urby,1,501,Studio,0,1.0,,2975.0,,asking,* Price includes concessions.,02/27/2027,,,
 2026-12-16,Journal Square Urby,1,703,Studio,0,1.0,,2915.0,,asking,* Price includes concessions.,12/20/2026,,,
 2026-12-16,Journal Square Urby,1,915,Studio,0,1.0,,2945.0,,asking,* Price includes concessions.,12/25/2026,,,
-2026-12-16,Journal Squared,1,1102,1BR,1,1.0,591,3125.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/07/2027,,,
-2026-12-16,Journal Squared,1,1601,1BR,1,1.0,656,3480.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/24/2027,,,
-2026-12-16,Journal Squared,1,2001,1BR,1,1.0,631,3110.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/06/2027,,,
-2026-12-16,Journal Squared,1,2003,1BR,1,1.0,652,2920.0,,asking,Up to 1 mo free on SELECT units (term not stated),04/07/2029,,,
+2026-12-16,Journal Squared,1,1601,1BR,1,1.0,656,3490.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/24/2027,,,
+2026-12-16,Journal Squared,1,2001,1BR,1,1.0,631,3100.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/06/2027,,,
 2026-12-16,Journal Squared,1,2312,1BR,1,1.0,870,3815.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
-2026-12-16,Journal Squared,1,3006,1BR,1,1.0,807,3675.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/06/2027,,,
-2026-12-16,Journal Squared,1,3105,1BR,1,1.0,618,3515.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/05/2027,,,
-2026-12-16,Journal Squared,1,3203,1BR,1,1.0,732,3750.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
+2026-12-16,Journal Squared,1,2702,1BR,1,1.0,738,3240.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
+2026-12-16,Journal Squared,1,3203,1BR,1,1.0,732,3755.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
 2026-12-16,Journal Squared,1,3208,1BR,1,1.0,610,3305.0,,asking,Up to 1 mo free on SELECT units (term not stated),12/31/2026,,,
-2026-12-16,Journal Squared,1,4906,1BR,1,1.0,623,3585.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
-2026-12-16,Journal Squared,1,5808,1BR,1,1.0,632,3430.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/29/2027,,,
-2026-12-16,Journal Squared,1,6103,1BR,1,1.0,732,3795.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/16/2027,,,
+2026-12-16,Journal Squared,1,3608,1BR,1,1.0,632,3340.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/29/2027,,,
+2026-12-16,Journal Squared,1,4003,1BR,1,1.0,652,3195.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/05/2027,,,
+2026-12-16,Journal Squared,1,4906,1BR,1,1.0,623,3595.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
+2026-12-16,Journal Squared,1,5006,1BR,1,1.0,807,3430.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
+2026-12-16,Journal Squared,1,5205,1BR,1,1.0,618,3585.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/04/2027,,,
+2026-12-16,Journal Squared,1,6103,1BR,1,1.0,732,3800.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/16/2027,,,
 2026-12-16,Journal Squared,1,6501,1BR,1,1.0,637,3280.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/07/2027,,,
 2026-12-16,Journal Squared,1,6511,1BR,1,1.0,635,3315.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/02/2027,,,
 2026-12-16,Journal Squared,1,,1BR,1,1.0,692,4000.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
-2026-12-16,Journal Squared,1,0908,2BR,2,2.0,1083,5170.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/22/2027,,,
-2026-12-16,Journal Squared,1,1110,2BR,2,2.0,934,4540.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
-2026-12-16,Journal Squared,1,1206,2BR,2,2.0,983,4620.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
-2026-12-16,Journal Squared,1,2209,2BR,2,2.0,1014,4765.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/04/2027,,,
-2026-12-16,Journal Squared,1,2409,2BR,2,2.0,1014,4765.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
-2026-12-16,Journal Squared,1,3310,2BR,2,2.0,1047,4945.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
-2026-12-16,Journal Squared,1,3607,2BR,2,2.0,1071,5070.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/17/2027,,,
-2026-12-16,Journal Squared,1,3804,2BR,2,2.0,1066,5225.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
-2026-12-16,Journal Squared,1,4102,2BR,2,2.0,1025,4940.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/08/2027,,,
-2026-12-16,Journal Squared,1,4702,2BR,2,2.0,1025,4655.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
-2026-12-16,Journal Squared,1,6110,2BR,2,2.0,1048,5130.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/25/2027,,,
-2026-12-16,Journal Squared,1,6204,2BR,2,2.0,1031,5165.0,,asking,Up to 1 mo free on SELECT units (term not stated),12/31/2026,,,
-2026-12-16,Journal Squared,1,1113,3BR,3,2.0,1286,5770.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/04/2027,,,
-2026-12-16,Journal Squared,1,1506,3BR,3,2.0,1158,5620.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/09/2027,,,
+2026-12-16,Journal Squared,1,0908,2BR,2,2.0,1083,5160.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/22/2027,,,
+2026-12-16,Journal Squared,1,1110,2BR,2,2.0,934,4550.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
+2026-12-16,Journal Squared,1,2409,2BR,2,2.0,1014,4775.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
+2026-12-16,Journal Squared,1,2506,2BR,2,2.0,991,4910.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/13/2027,,,
+2026-12-16,Journal Squared,1,3210,2BR,2,2.0,1047,5060.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/11/2027,,,
+2026-12-16,Journal Squared,1,3310,2BR,2,2.0,1047,4935.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
+2026-12-16,Journal Squared,1,3607,2BR,2,2.0,1071,5060.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/17/2027,,,
+2026-12-16,Journal Squared,1,3804,2BR,2,2.0,1066,5235.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
+2026-12-16,Journal Squared,1,4102,2BR,2,2.0,1025,4955.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/08/2027,,,
+2026-12-16,Journal Squared,1,4702,2BR,2,2.0,1025,4670.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
+2026-12-16,Journal Squared,1,6110,2BR,2,2.0,1048,5145.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/25/2027,,,
+2026-12-16,Journal Squared,1,6204,2BR,2,2.0,1031,5180.0,,asking,Up to 1 mo free on SELECT units (term not stated),12/31/2026,,,
+2026-12-16,Journal Squared,1,1113,3BR,3,2.0,1286,5785.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/04/2027,,,
+2026-12-16,Journal Squared,1,1506,3BR,3,2.0,1158,5635.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/09/2027,,,
 2026-12-16,Journal Squared,1,2109,3BR,3,2.0,1422,6690.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/02/2027,,,
 2026-12-16,Journal Squared,1,2809,3BR,3,2.0,1422,6720.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
-2026-12-16,Journal Squared,1,1001,Studio,0,1.0,488,2870.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
-2026-12-16,Journal Squared,1,1213,Studio,0,1.0,487,2935.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/13/2027,,,
-2026-12-16,Journal Squared,1,1216,Studio,0,1.0,569,3040.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/01/2027,,,
-2026-12-16,Journal Squared,1,1404,Studio,0,1.0,400,2835.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/18/2027,,,
-2026-12-16,Journal Squared,1,1505,Studio,0,1.0,558,2965.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/24/2027,,,
-2026-12-16,Journal Squared,1,1508,Studio,0,1.0,621,3175.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/09/2027,,,
+2026-12-16,Journal Squared,1,1001,Studio,0,1.0,488,2880.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/07/2027,,,
+2026-12-16,Journal Squared,1,1213,Studio,0,1.0,487,2945.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/13/2027,,,
+2026-12-16,Journal Squared,1,1216,Studio,0,1.0,569,3050.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/01/2027,,,
+2026-12-16,Journal Squared,1,1404,Studio,0,1.0,400,2845.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/18/2027,,,
+2026-12-16,Journal Squared,1,1505,Studio,0,1.0,558,2975.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/24/2027,,,
 2026-12-16,Journal Squared,1,1509,Studio,0,1.0,622,3175.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/19/2027,,,
-2026-12-16,Journal Squared,1,1811,Studio,0,1.0,474,2990.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
+2026-12-16,Journal Squared,1,1708,Studio,0,1.0,431,3085.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/25/2027,,,
+2026-12-16,Journal Squared,1,1811,Studio,0,1.0,474,3000.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
 2026-12-16,Journal Squared,1,2311,Studio,0,1.0,436,3000.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/17/2027,,,
-2026-12-16,Journal Squared,1,2707,Studio,0,1.0,526,3100.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/02/2027,,,
-2026-12-16,Journal Squared,1,4511,Studio,0,1.0,573,3100.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/11/2027,,,
-2026-12-16,Journal Squared,1,5709,Studio,0,1.0,467,2975.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
+2026-12-16,Journal Squared,1,2707,Studio,0,1.0,526,3110.0,,asking,Up to 1 mo free on SELECT units (term not stated),01/02/2027,,,
+2026-12-16,Journal Squared,1,4511,Studio,0,1.0,573,3110.0,,asking,Up to 1 mo free on SELECT units (term not stated),02/11/2027,,,
+2026-12-16,Journal Squared,1,5709,Studio,0,1.0,467,2985.0,,asking,Up to 1 mo free on SELECT units (term not stated),Now,,,
 2026-11-06,MetroVue,1,1103,1BR,1,1.0,,2850.0,,asking,"*Net effective monthly rent reflects one free month on a 13-month lease (12 months paid + 13th month free), averaged over 13 months. Gross rent is due during paid months. Rent figures are rounded to the nearest dollar fo",12/01/2026,,,
 2026-11-06,MetroVue,1,201,1BR,1,1.0,,2700.0,,asking,"*Net effective monthly rent reflects one free month on a 13-month lease (12 months paid + 13th month free), averaged over 13 months. Gross rent is due during paid months. Rent figures are rounded to the nearest dollar fo",AVAILABLE NOW!,,,
 2026-11-06,MetroVue,1,206,1BR,1,1.0,562,2850.0,,asking,"*Net effective monthly rent reflects one free month on a 13-month lease (12 months paid + 13th month free), averaged over 13 months. Gross rent is due during paid months. Rent figures are rounded to the nearest dollar fo",12/20/2026,,,
@@ -157,6 +160,7 @@ snapshot_date,building,in_market,unit,unit_type,beds,baths,sqft,asking_rent,net_
 2026-12-16,The Greyson,1,PH17,Studio,0,1.0,,3349.0,3045.0,net+derived_gross,OFFERING UP TO 3 MONTHS FREE*,,,2,24
 2026-12-16,The Greyson,1,PH24,Studio,0,1.0,,3349.0,3045.0,net+derived_gross,OFFERING UP TO 3 MONTHS FREE*,,,2,24
 2026-12-16,The Journal,1,0205,1BR,1,1.0,811,3866.0,3479.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
+2026-12-16,The Journal,1,0505,1BR,1,1.0,855,3880.0,3492.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,0713,1BR,1,1.0,693,4040.0,3636.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,1005,1BR,1,1.0,855,4106.0,3695.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,1017,1BR,1,1.0,831,4306.0,3875.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
@@ -203,7 +207,6 @@ snapshot_date,building,in_market,unit,unit_type,beds,baths,sqft,asking_rent,net_
 2026-12-16,The Journal,1,4407S,2BR,2,2.0,1032,6896.0,6206.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,4614S,2BR,2,2.0,989,6030.0,5427.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,4914N,2BR,2,2.0,989,5926.0,5333.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
-2026-12-16,The Journal,1,5107N,2BR,2,2.0,1032,6196.0,5576.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,5214S,2BR,2,2.0,989,6126.0,5513.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,5814N,2BR,2,2.0,989,5996.0,5396.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,5914S,2BR,2,2.0,989,6160.0,5544.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
@@ -213,6 +216,7 @@ snapshot_date,building,in_market,unit,unit_type,beds,baths,sqft,asking_rent,net_
 2026-12-16,The Journal,1,0908,Studio,0,1.0,524,3236.0,2912.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,1004,Studio,0,1.0,461,3290.0,2961.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,1308N,Studio,0,1.0,470,3296.0,2966.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
+2026-12-16,The Journal,1,3015N,Studio,0,1.0,405,3340.0,3006.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,3203N,Studio,0,1.0,461,3426.0,3083.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,3504N,Studio,0,1.0,430,3296.0,2966.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,3703N,Studio,0,1.0,461,3450.0,3105.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
@@ -222,6 +226,7 @@ snapshot_date,building,in_market,unit,unit_type,beds,baths,sqft,asking_rent,net_
 2026-12-16,The Journal,1,4104N,Studio,0,1.0,430,3380.0,3042.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,4603S,Studio,0,1.0,459,3410.0,3069.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,4808S,Studio,0,1.0,481,3376.0,3038.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
+2026-12-16,The Journal,1,4904S,Studio,0,1.0,430,3380.0,3042.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,5003S,Studio,0,1.0,459,3430.0,3087.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,5404S,Studio,0,1.0,430,3406.0,3065.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20
 2026-12-16,The Journal,1,5715S,Studio,0,1.0,385,3406.0,3065.0,net+derived_gross,UP TO 2 MONTHS FREE*,,,2,20

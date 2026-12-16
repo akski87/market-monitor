@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "generated_at": "2026-12-16T05:20:25+00:00",
+  "generated_at": "2026-12-16T20:32:29+00:00",
   "window_start": "2025-12-16",
   "units": [
     {
@@ -2587,6 +2587,27 @@
       "active": 0
     },
     {
+      "snapshot_date": "2026-12-16",
+      "building": "505 Summit",
+      "in_market": 1,
+      "unit": "2404",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 695,
+      "asking_rent": 3536.0,
+      "net_effective_rent": 3210.0,
+      "price_basis": "both",
+      "concession_text": "*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.",
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": 2.5,
+      "lease_months": 24,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "active": 1
+    },
+    {
       "snapshot_date": "2026-09-11",
       "building": "505 Summit",
       "in_market": 1,
@@ -5170,7 +5191,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-07-03",
+      "snapshot_date": "2026-12-16",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "2902",
@@ -5178,17 +5199,17 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 638,
-      "asking_rent": 3451.0,
-      "net_effective_rent": 3041.0,
+      "asking_rent": 3391.0,
+      "net_effective_rent": 3078.0,
       "price_basis": "both",
-      "concession_text": "GRAND OPENING: OFFERING UP TO 2.5 MONTHS FREE*",
+      "concession_text": "*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.",
       "available_date": null,
       "data_flag": "",
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-06-12",
-      "last_seen": "2026-07-03",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-11-01",
@@ -11206,7 +11227,7 @@
       "baths": 2.0,
       "sqft": null,
       "asking_rent": null,
-      "net_effective_rent": 4130.0,
+      "net_effective_rent": 4720.0,
       "price_basis": "net_effective",
       "concession_text": "* Price includes concessions.",
       "available_date": "Now",
@@ -11214,6 +11235,27 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-09-11",
+      "last_seen": "2026-12-16",
+      "active": 1
+    },
+    {
+      "snapshot_date": "2026-12-16",
+      "building": "Journal Square Urby",
+      "in_market": 1,
+      "unit": "1114",
+      "unit_type": "2BR",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": null,
+      "asking_rent": 4535.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": "* Price includes concessions.",
+      "available_date": "03/03/2027",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null,
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "active": 1
     },
@@ -11877,7 +11919,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": null,
-      "asking_rent": 3025.0,
+      "asking_rent": 2975.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "* Price includes concessions.",
@@ -12570,7 +12612,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": null,
-      "asking_rent": 3005.0,
+      "asking_rent": 2975.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "* Price includes concessions.",
@@ -12877,7 +12919,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-10",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1102",
@@ -12885,7 +12927,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 591,
-      "asking_rent": 3125.0,
+      "asking_rent": 3140.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -12894,8 +12936,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-16",
-      "active": 1
+      "last_seen": "2026-12-10",
+      "active": 0
     },
     {
       "snapshot_date": "2026-07-10",
@@ -13053,7 +13095,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 656,
-      "asking_rent": 3480.0,
+      "asking_rent": 3490.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -13368,7 +13410,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 631,
-      "asking_rent": 3110.0,
+      "asking_rent": 3100.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -13421,27 +13463,6 @@
       "first_seen": "2026-07-22",
       "last_seen": "2026-08-17",
       "active": 0
-    },
-    {
-      "snapshot_date": "2026-12-16",
-      "building": "Journal Squared",
-      "in_market": 1,
-      "unit": "2003",
-      "unit_type": "1BR",
-      "beds": 1,
-      "baths": 1.0,
-      "sqft": 652,
-      "asking_rent": 2920.0,
-      "net_effective_rent": null,
-      "price_basis": "asking",
-      "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
-      "available_date": "04/07/2029",
-      "data_flag": "",
-      "conc_months": null,
-      "lease_months": null,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "active": 1
     },
     {
       "snapshot_date": "2026-06-08",
@@ -13759,7 +13780,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-12",
+      "snapshot_date": "2026-12-16",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2702",
@@ -13767,7 +13788,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 738,
-      "asking_rent": 3265.0,
+      "asking_rent": 3240.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -13776,8 +13797,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-11-08",
@@ -13990,7 +14011,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-08",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3006",
@@ -13998,7 +14019,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 807,
-      "asking_rent": 3675.0,
+      "asking_rent": 3690.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -14007,8 +14028,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-16",
-      "active": 1
+      "last_seen": "2026-12-08",
+      "active": 0
     },
     {
       "snapshot_date": "2026-11-23",
@@ -14095,7 +14116,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-15",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3105",
@@ -14103,7 +14124,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 618,
-      "asking_rent": 3515.0,
+      "asking_rent": 3510.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -14112,8 +14133,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "active": 1
+      "last_seen": "2026-12-15",
+      "active": 0
     },
     {
       "snapshot_date": "2026-07-15",
@@ -14145,7 +14166,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 732,
-      "asking_rent": 3750.0,
+      "asking_rent": 3755.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -14599,7 +14620,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-11",
+      "snapshot_date": "2026-12-16",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3608",
@@ -14607,7 +14628,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 632,
-      "asking_rent": 3315.0,
+      "asking_rent": 3340.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -14616,8 +14637,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-07-27",
@@ -14746,7 +14767,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-15",
+      "snapshot_date": "2026-12-16",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "4003",
@@ -14754,7 +14775,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 652,
-      "asking_rent": 3210.0,
+      "asking_rent": 3195.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -14763,8 +14784,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-15",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-12-13",
@@ -15279,7 +15300,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 623,
-      "asking_rent": 3585.0,
+      "asking_rent": 3595.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -15376,7 +15397,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-15",
+      "snapshot_date": "2026-12-16",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "5006",
@@ -15384,7 +15405,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 807,
-      "asking_rent": 3445.0,
+      "asking_rent": 3430.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -15393,8 +15414,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-15",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-10-26",
@@ -15521,6 +15542,27 @@
       "first_seen": "2026-08-19",
       "last_seen": "2026-10-03",
       "active": 0
+    },
+    {
+      "snapshot_date": "2026-12-16",
+      "building": "Journal Squared",
+      "in_market": 1,
+      "unit": "5205",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 618,
+      "asking_rent": 3585.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
+      "available_date": "02/04/2027",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-07-18",
@@ -15817,7 +15859,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-12",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "5808",
@@ -15825,7 +15867,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 632,
-      "asking_rent": 3430.0,
+      "asking_rent": 3415.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -15834,8 +15876,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16",
-      "active": 1
+      "last_seen": "2026-12-12",
+      "active": 0
     },
     {
       "snapshot_date": "2026-12-16",
@@ -15846,7 +15888,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 732,
-      "asking_rent": 3795.0,
+      "asking_rent": 3800.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16077,7 +16119,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1083,
-      "asking_rent": 5170.0,
+      "asking_rent": 5160.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16182,7 +16224,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 934,
-      "asking_rent": 4540.0,
+      "asking_rent": 4550.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16216,7 +16258,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-13",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1206",
@@ -16224,7 +16266,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 983,
-      "asking_rent": 4620.0,
+      "asking_rent": 4795.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16233,8 +16275,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-16",
-      "active": 1
+      "last_seen": "2026-12-13",
+      "active": 0
     },
     {
       "snapshot_date": "2026-07-30",
@@ -16363,7 +16405,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-15",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2209",
@@ -16371,7 +16413,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1014,
-      "asking_rent": 4765.0,
+      "asking_rent": 4750.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16380,8 +16422,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-16",
-      "active": 1
+      "last_seen": "2026-12-15",
+      "active": 0
     },
     {
       "snapshot_date": "2026-09-25",
@@ -16497,7 +16539,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1014,
-      "asking_rent": 4765.0,
+      "asking_rent": 4775.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16531,7 +16573,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-15",
+      "snapshot_date": "2026-12-16",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2506",
@@ -16539,7 +16581,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 991,
-      "asking_rent": 4885.0,
+      "asking_rent": 4910.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16548,8 +16590,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-15",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-07-23",
@@ -16594,7 +16636,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-12",
+      "snapshot_date": "2026-12-16",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3210",
@@ -16602,7 +16644,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1047,
-      "asking_rent": 5110.0,
+      "asking_rent": 5060.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16611,8 +16653,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-12",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-07-08",
@@ -16665,7 +16707,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1047,
-      "asking_rent": 4945.0,
+      "asking_rent": 4935.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16833,7 +16875,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1071,
-      "asking_rent": 5070.0,
+      "asking_rent": 5060.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16896,7 +16938,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1066,
-      "asking_rent": 5225.0,
+      "asking_rent": 5235.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -16938,7 +16980,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1025,
-      "asking_rent": 4940.0,
+      "asking_rent": 4955.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -17211,7 +17253,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1025,
-      "asking_rent": 4655.0,
+      "asking_rent": 4670.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -17631,7 +17673,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1048,
-      "asking_rent": 5130.0,
+      "asking_rent": 5145.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -17652,7 +17694,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1031,
-      "asking_rent": 5165.0,
+      "asking_rent": 5180.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -17778,7 +17820,7 @@
       "beds": 3,
       "baths": 2.0,
       "sqft": 1286,
-      "asking_rent": 5770.0,
+      "asking_rent": 5785.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -17883,7 +17925,7 @@
       "beds": 3,
       "baths": 2.0,
       "sqft": 1158,
-      "asking_rent": 5620.0,
+      "asking_rent": 5635.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -18114,7 +18156,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 488,
-      "asking_rent": 2870.0,
+      "asking_rent": 2880.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -18471,7 +18513,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 487,
-      "asking_rent": 2935.0,
+      "asking_rent": 2945.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -18492,7 +18534,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 569,
-      "asking_rent": 3040.0,
+      "asking_rent": 3050.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -18555,7 +18597,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 400,
-      "asking_rent": 2835.0,
+      "asking_rent": 2845.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -18723,7 +18765,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 558,
-      "asking_rent": 2965.0,
+      "asking_rent": 2975.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -18757,7 +18799,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-13",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1508",
@@ -18774,8 +18816,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-16",
-      "active": 1
+      "last_seen": "2026-12-13",
+      "active": 0
     },
     {
       "snapshot_date": "2026-12-16",
@@ -18988,7 +19030,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-12",
+      "snapshot_date": "2026-12-16",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1708",
@@ -19005,8 +19047,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-12",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-07-18",
@@ -19122,7 +19164,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 474,
-      "asking_rent": 2990.0,
+      "asking_rent": 3000.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -19521,7 +19563,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 526,
-      "asking_rent": 3100.0,
+      "asking_rent": 3110.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -19857,7 +19899,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 573,
-      "asking_rent": 3100.0,
+      "asking_rent": 3110.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -20046,7 +20088,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 467,
-      "asking_rent": 2975.0,
+      "asking_rent": 2985.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -23816,6 +23858,27 @@
       "first_seen": "2026-06-11",
       "last_seen": "2026-09-30",
       "active": 0
+    },
+    {
+      "snapshot_date": "2026-12-16",
+      "building": "The Journal",
+      "in_market": 1,
+      "unit": "0505",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 855,
+      "asking_rent": 3880.0,
+      "net_effective_rent": 3492.0,
+      "price_basis": "net+derived_gross",
+      "concession_text": "UP TO 2 MONTHS FREE*",
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": 2,
+      "lease_months": 20,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-07-03",
@@ -32554,7 +32617,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-15",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5107N",
@@ -32571,8 +32634,8 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-26",
-      "last_seen": "2026-12-16",
-      "active": 1
+      "last_seen": "2026-12-15",
+      "active": 0
     },
     {
       "snapshot_date": "2026-06-08",
@@ -35116,7 +35179,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-07-01",
+      "snapshot_date": "2026-12-16",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3015N",
@@ -35124,8 +35187,8 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 405,
-      "asking_rent": 3240.0,
-      "net_effective_rent": 2916.0,
+      "asking_rent": 3340.0,
+      "net_effective_rent": 3006.0,
       "price_basis": "net+derived_gross",
       "concession_text": "UP TO 2 MONTHS FREE*",
       "available_date": null,
@@ -35133,8 +35196,8 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-24",
-      "last_seen": "2026-07-01",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-08-29",
@@ -36397,7 +36460,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-08-11",
+      "snapshot_date": "2026-12-16",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4904S",
@@ -36414,8 +36477,8 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-07-29",
-      "last_seen": "2026-08-11",
-      "active": 0
+      "last_seen": "2026-12-16",
+      "active": 1
     },
     {
       "snapshot_date": "2026-06-08",

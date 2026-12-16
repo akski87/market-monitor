@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:20:24+00:00",
+  "generated_at": "2026-12-16T20:32:29+00:00",
   "as_of": "2026-12-16",
   "buildings": [
     {
@@ -3033,7 +3033,7 @@
       "address": "505 Summit Ave, Jersey City, NJ",
       "lat": 40.731121,
       "lng": -74.060783,
-      "phys_recorded": 144,
+      "phys_recorded": 145,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -3045,7 +3045,7 @@
       "method": "dom_read",
       "source_url": "https://www.505summit.com/availability",
       "portal_url": null,
-      "available_now": 15,
+      "available_now": 17,
       "concession_text": "*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.",
       "concession_pct": 0.1042,
       "conc_derived_pct": 0.0924,
@@ -3053,17 +3053,17 @@
       "as_of": "2026-12-16",
       "by_type": {
         "1BR": {
-          "count": 4,
-          "asking_avg": 3717,
-          "net_avg": 3374,
-          "sqft_avg": 658,
-          "asking_min": 3621,
+          "count": 5,
+          "asking_avg": 3681,
+          "net_avg": 3341,
+          "sqft_avg": 666,
+          "asking_min": 3536,
           "asking_max": 3806,
-          "net_min": 3287,
+          "net_min": 3210,
           "net_max": 3455,
-          "asking_psf": 68.35,
-          "net_psf": 62.04,
-          "psf_n": 4
+          "asking_psf": 66.89,
+          "net_psf": 60.72,
+          "psf_n": 5
         },
         "2BR": {
           "count": 7,
@@ -3079,17 +3079,17 @@
           "psf_n": 7
         },
         "Studio": {
-          "count": 4,
-          "asking_avg": 3250,
-          "net_avg": 2950,
-          "sqft_avg": 540,
+          "count": 5,
+          "asking_avg": 3278,
+          "net_avg": 2976,
+          "sqft_avg": 559,
           "asking_min": 3126,
-          "asking_max": 3311,
+          "asking_max": 3391,
           "net_min": 2838,
-          "net_max": 3006,
-          "asking_psf": 73.39,
-          "net_psf": 66.63,
-          "psf_n": 4
+          "net_max": 3078,
+          "asking_psf": 71.47,
+          "net_psf": 64.88,
+          "psf_n": 5
         }
       },
       "history": [
@@ -4030,8 +4030,8 @@
         },
         {
           "date": "2026-12-16",
-          "n": 15,
-          "ne": 4039
+          "n": 17,
+          "ne": 3934
         }
       ]
     },
@@ -5527,7 +5527,7 @@
       "method": "dom_read",
       "source_url": "https://www.urby.com/location/journal-square/availability",
       "portal_url": null,
-      "available_now": 11,
+      "available_now": 12,
       "concession_text": "* Price includes concessions.",
       "concession_pct": null,
       "conc_derived_pct": null,
@@ -5548,25 +5548,25 @@
           "psf_n": 0
         },
         "2BR": {
-          "count": 2,
-          "asking_avg": 4575,
-          "net_avg": 4130,
+          "count": 3,
+          "asking_avg": 4555,
+          "net_avg": 4720,
           "sqft_avg": null,
-          "asking_min": 4575,
+          "asking_min": 4535,
           "asking_max": 4575,
-          "net_min": 4130,
-          "net_max": 4130,
+          "net_min": 4720,
+          "net_max": 4720,
           "asking_psf": null,
           "net_psf": null,
           "psf_n": 0
         },
         "Studio": {
           "count": 5,
-          "asking_avg": 2975,
+          "asking_avg": 2959,
           "net_avg": null,
           "sqft_avg": null,
           "asking_min": 2915,
-          "asking_max": 3025,
+          "asking_max": 2985,
           "net_min": null,
           "net_max": null,
           "asking_psf": null,
@@ -6512,8 +6512,8 @@
         },
         {
           "date": "2026-12-16",
-          "n": 11,
-          "ne": 3324
+          "n": 12,
+          "ne": 3467
         }
       ]
     },
@@ -6545,40 +6545,40 @@
       "by_type": {
         "1BR": {
           "count": 15,
-          "asking_avg": 3473,
+          "asking_avg": 3483,
           "net_avg": null,
-          "sqft_avg": 675,
-          "asking_min": 2920,
+          "sqft_avg": 684,
+          "asking_min": 3100,
           "asking_max": 4000,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 62.15,
+          "asking_psf": 61.52,
           "net_psf": null,
           "psf_n": 15
         },
         "2BR": {
           "count": 12,
-          "asking_avg": 4916,
+          "asking_avg": 4970,
           "net_avg": null,
-          "sqft_avg": 1028,
-          "asking_min": 4540,
-          "asking_max": 5225,
+          "sqft_avg": 1032,
+          "asking_min": 4550,
+          "asking_max": 5235,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 57.36,
+          "asking_psf": 57.81,
           "net_psf": null,
           "psf_n": 12
         },
         "3BR": {
           "count": 4,
-          "asking_avg": 6200,
+          "asking_avg": 6208,
           "net_avg": null,
           "sqft_avg": 1322,
-          "asking_min": 5620,
+          "asking_min": 5635,
           "asking_max": 6720,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 56.31,
+          "asking_psf": 56.38,
           "net_psf": null,
           "psf_n": 4
         },
@@ -6586,12 +6586,12 @@
           "count": 12,
           "asking_avg": 3013,
           "net_avg": null,
-          "sqft_avg": 518,
-          "asking_min": 2835,
+          "sqft_avg": 503,
+          "asking_min": 2845,
           "asking_max": 3175,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 70.73,
+          "asking_psf": 72.96,
           "net_psf": null,
           "psf_n": 12
         }
@@ -7530,7 +7530,7 @@
         {
           "date": "2026-12-16",
           "n": 43,
-          "ne": 4001
+          "ne": 4020
         }
       ]
     },
@@ -9638,7 +9638,7 @@
       "address": "36 Journal Square, Jersey City, NJ",
       "lat": 40.731008,
       "lng": -74.062295,
-      "phys_recorded": 556,
+      "phys_recorded": 557,
       "phys_modeled": true,
       "phys_lines": 42,
       "phys_plans": 0,
@@ -9650,7 +9650,7 @@
       "method": "dom_read",
       "source_url": "https://www.journaljc.com/availability",
       "portal_url": null,
-      "available_now": 80,
+      "available_now": 82,
       "concession_text": "UP TO 2 MONTHS FREE*",
       "concession_pct": 0.1,
       "conc_derived_pct": 0.1001,
@@ -9658,30 +9658,30 @@
       "as_of": "2026-12-16",
       "by_type": {
         "1BR": {
-          "count": 40,
-          "asking_avg": 4010,
-          "net_avg": 3609,
-          "sqft_avg": 714,
+          "count": 41,
+          "asking_avg": 4007,
+          "net_avg": 3606,
+          "sqft_avg": 717,
           "asking_min": 3636,
           "asking_max": 4576,
           "net_min": 3272,
           "net_max": 4118,
-          "asking_psf": 67.73,
-          "net_psf": 60.95,
-          "psf_n": 40
+          "asking_psf": 67.4,
+          "net_psf": 60.66,
+          "psf_n": 41
         },
         "2BR": {
-          "count": 11,
-          "asking_avg": 6114,
-          "net_avg": 5503,
+          "count": 10,
+          "asking_avg": 6106,
+          "net_avg": 5495,
           "sqft_avg": 1033,
           "asking_min": 5796,
           "asking_max": 6896,
           "net_min": 5216,
           "net_max": 6206,
-          "asking_psf": 71.35,
-          "net_psf": 64.21,
-          "psf_n": 11
+          "asking_psf": 71.28,
+          "net_psf": 64.15,
+          "psf_n": 10
         },
         "3BR": {
           "count": 2,
@@ -9697,17 +9697,17 @@
           "psf_n": 2
         },
         "Studio": {
-          "count": 27,
-          "asking_avg": 3424,
-          "net_avg": 3082,
-          "sqft_avg": 452,
+          "count": 29,
+          "asking_avg": 3420,
+          "net_avg": 3078,
+          "sqft_avg": 450,
           "asking_min": 3116,
           "asking_max": 3656,
           "net_min": 2804,
           "net_max": 3290,
-          "asking_psf": 91.5,
-          "net_psf": 82.35,
-          "psf_n": 27
+          "asking_psf": 91.86,
+          "net_psf": 82.66,
+          "psf_n": 29
         }
       },
       "history": [
@@ -10648,8 +10648,8 @@
         },
         {
           "date": "2026-12-16",
-          "n": 80,
-          "ne": 3762
+          "n": 82,
+          "ne": 3719
         }
       ]
     }
@@ -15332,28 +15332,28 @@
     },
     {
       "date": "2026-12-16",
-      "total_available": 205,
+      "total_available": 210,
       "by_type": {
         "1BR": {
-          "asking": 3701.0,
-          "net": 3484.0
+          "asking": 3703.0,
+          "net": 3480.0
         },
         "2BR": {
-          "asking": 5335.0,
-          "net": 5132.0
+          "asking": 5308.0,
+          "net": 5139.0
         },
         "3BR": {
-          "asking": 6373.0,
+          "asking": 6377.0,
           "net": 5960.0
         },
         "Studio": {
-          "asking": 3163.0,
-          "net": 2935.0
+          "asking": 3170.0,
+          "net": 2941.0
         }
       },
       "note": "Auto from daily ingest.",
-      "all_asking": 3914.0,
-      "all_net": 3609.0
+      "all_asking": 3900.0,
+      "all_net": 3583.0
     }
   ],
   "unit_mix": [
@@ -15560,7 +15560,7 @@
     },
     {
       "t": "1BR",
-      "n": 616,
+      "n": 618,
       "avg_sqft": 698.0,
       "min_sqft": 517,
       "max_sqft": 1117
@@ -15581,7 +15581,7 @@
     }
   ],
   "data_quality": {
-    "checked_at": "2026-12-16T05:20:24+00:00",
+    "checked_at": "2026-12-16T20:32:29+00:00",
     "errors": [],
     "warnings": [
       "134 Baldwin: no listings captured on 2026-12-16 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
