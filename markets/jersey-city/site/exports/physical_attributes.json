@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:23:21+00:00",
+  "generated_at": "2026-12-18T16:59:49+00:00",
   "buildings": [
     {
       "id": "urby",
@@ -311,6 +311,12 @@
           "beds": 2,
           "baths": 2.0,
           "sqft": 907
+        },
+        {
+          "unit": "2001",
+          "beds": 0,
+          "baths": 1,
+          "sqft": null
         },
         {
           "unit": "2008",
