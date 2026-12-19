@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-18",
-  "generated_at": "2026-12-18T16:59:49+00:00",
-  "window_start": "2025-12-18",
+  "as_of": "2026-12-19",
+  "generated_at": "2026-12-19T16:06:46+00:00",
+  "window_start": "2025-12-19",
   "units": [
     {
       "snapshot_date": "2026-08-17",
@@ -1093,10 +1093,10 @@
       "lease_months": null,
       "first_seen": "2026-11-06",
       "last_seen": "2026-12-18",
-      "active": 1
+      "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0316",
@@ -1113,11 +1113,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0401",
@@ -1134,11 +1134,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0405",
@@ -1155,7 +1155,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -1201,7 +1201,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0516",
@@ -1218,7 +1218,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -1390,7 +1390,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0806",
@@ -1407,7 +1407,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -1453,7 +1453,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0815",
@@ -1470,7 +1470,28 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "active": 1
+    },
+    {
+      "snapshot_date": "2026-12-19",
+      "building": "3 Journal Square",
+      "in_market": 1,
+      "unit": "0817",
+      "unit_type": "1BR",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 752,
+      "asking_rent": 3280.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -1495,7 +1516,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0915",
@@ -1512,7 +1533,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -1621,7 +1642,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "1210",
@@ -1638,7 +1659,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -1663,7 +1684,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "PH15",
@@ -1680,7 +1701,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -1747,7 +1768,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0503",
@@ -1764,7 +1785,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -1789,7 +1810,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0614",
@@ -1806,11 +1827,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0803",
@@ -1827,7 +1848,28 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "active": 1
+    },
+    {
+      "snapshot_date": "2026-12-19",
+      "building": "3 Journal Square",
+      "in_market": 1,
+      "unit": "0202",
+      "unit_type": "Studio",
+      "beds": 0,
+      "baths": 1.0,
+      "sqft": 496,
+      "asking_rent": 2490.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": null,
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -1936,7 +1978,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "0807",
@@ -1953,7 +1995,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -2167,7 +2209,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "3 Journal Square",
       "in_market": 1,
       "unit": "1112",
@@ -2184,7 +2226,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -2524,7 +2566,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "345 Baldwin",
       "in_market": 1,
       "unit": "307",
@@ -2541,7 +2583,7 @@
       "conc_months": 1,
       "lease_months": 12,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -2881,7 +2923,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "1504",
@@ -2898,11 +2940,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "1705",
@@ -2919,11 +2961,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "309",
@@ -2940,7 +2982,7 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -2965,7 +3007,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "1205",
@@ -2982,11 +3024,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "1401",
@@ -3003,11 +3045,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "1901",
@@ -3024,11 +3066,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "301",
@@ -3045,11 +3087,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "307",
@@ -3066,11 +3108,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "311",
@@ -3087,11 +3129,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "312",
@@ -3108,11 +3150,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "711",
@@ -3129,11 +3171,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "808",
@@ -3150,11 +3192,11 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "413 Summit",
       "in_market": 1,
       "unit": "812",
@@ -3171,7 +3213,7 @@
       "conc_months": 1,
       "lease_months": 13,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -3217,7 +3259,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "0808",
@@ -3234,7 +3276,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -3448,7 +3490,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "2404",
@@ -3465,7 +3507,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -3490,7 +3532,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "2804",
@@ -3507,7 +3549,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -4015,7 +4057,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "3904",
@@ -4032,7 +4074,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -4183,7 +4225,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "4310",
@@ -4200,7 +4242,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -5254,7 +5296,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "1512",
@@ -5271,7 +5313,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -5296,7 +5338,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "2512",
@@ -5313,7 +5355,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -5380,7 +5422,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "3001",
@@ -5397,7 +5439,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-09-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -5569,7 +5611,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "3801",
@@ -5586,11 +5628,11 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "4101",
@@ -5607,11 +5649,11 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "4201",
@@ -5628,11 +5670,11 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "4301",
@@ -5649,7 +5691,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -5968,6 +6010,27 @@
       "active": 0
     },
     {
+      "snapshot_date": "2026-12-19",
+      "building": "505 Summit",
+      "in_market": 1,
+      "unit": "2202",
+      "unit_type": "Studio",
+      "beds": 0,
+      "baths": 1.0,
+      "sqft": 625,
+      "asking_rent": 3421.0,
+      "net_effective_rent": 3106.0,
+      "price_basis": "both",
+      "concession_text": "*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.",
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": 2.5,
+      "lease_months": 24,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "active": 1
+    },
+    {
       "snapshot_date": "2026-11-05",
       "building": "505 Summit",
       "in_market": 1,
@@ -6052,7 +6115,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "2902",
@@ -6069,7 +6132,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-06-12",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -6136,7 +6199,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "3403",
@@ -6153,7 +6216,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -6199,7 +6262,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "3605",
@@ -6216,7 +6279,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -6409,7 +6472,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "4305",
@@ -6426,7 +6489,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -6724,7 +6787,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "505 Summit",
       "in_market": 1,
       "unit": "4802",
@@ -6741,7 +6804,7 @@
       "conc_months": 2.5,
       "lease_months": 24,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -11743,7 +11806,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "0312",
@@ -11760,7 +11823,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -11869,7 +11932,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "0516",
@@ -11886,7 +11949,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -12016,7 +12079,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "0802",
@@ -12033,7 +12096,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -12100,7 +12163,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "0903",
@@ -12117,7 +12180,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -12181,7 +12244,7 @@
       "lease_months": null,
       "first_seen": "2026-10-16",
       "last_seen": "2026-12-18",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-07-16",
@@ -12268,7 +12331,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "1107",
@@ -12285,7 +12348,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -13339,7 +13402,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "2006",
@@ -13356,7 +13419,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -13570,7 +13633,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "0221",
@@ -13587,7 +13650,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -14137,7 +14200,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "0911",
@@ -14154,7 +14217,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -14452,7 +14515,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "1609",
@@ -14469,7 +14532,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -15061,7 +15124,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Four Twenty Five Summit",
       "in_market": 1,
       "unit": "PH05",
@@ -15078,7 +15141,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-09-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -17056,7 +17119,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "1016",
@@ -17067,13 +17130,13 @@
       "asking_rent": 3265.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "02/03/2027",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -17266,7 +17329,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "1616",
@@ -17274,20 +17337,20 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": null,
-      "asking_rent": 3502.0,
+      "asking_rent": 3295.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "Now",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "1716",
@@ -17298,13 +17361,13 @@
       "asking_rent": 3295.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "02/03/2027",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -17644,7 +17707,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "411",
@@ -17655,13 +17718,13 @@
       "asking_rent": 3195.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "Now",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -17980,7 +18043,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "1112",
@@ -17988,20 +18051,20 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": null,
-      "asking_rent": null,
-      "net_effective_rent": 3835.0,
-      "price_basis": "net_effective",
-      "concession_text": "* Price includes concessions.",
+      "asking_rent": 4720.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "Now",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-09-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "1114",
@@ -18012,13 +18075,13 @@
       "asking_rent": 4535.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "03/03/2027",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -18358,7 +18421,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "2114",
@@ -18369,13 +18432,13 @@
       "asking_rent": 4575.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "02/17/2027",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -18673,7 +18736,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "1301",
@@ -18684,13 +18747,13 @@
       "asking_rent": 2975.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "01/26/2027",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -19114,7 +19177,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "2001",
@@ -19125,13 +19188,13 @@
       "asking_rent": 2995.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "02/25/2027",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -19261,7 +19324,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "2215",
@@ -19272,13 +19335,13 @@
       "asking_rent": 2985.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "02/19/2027",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -19387,7 +19450,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "501",
@@ -19398,13 +19461,13 @@
       "asking_rent": 2975.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "02/27/2027",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -19471,7 +19534,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "703",
@@ -19482,13 +19545,13 @@
       "asking_rent": 2915.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "12/20/2026",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -19618,7 +19681,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Square Urby",
       "in_market": 1,
       "unit": "915",
@@ -19629,13 +19692,13 @@
       "asking_rent": 2945.0,
       "net_effective_rent": null,
       "price_basis": "asking",
-      "concession_text": "* Price includes concessions.",
+      "concession_text": "1 Month Free! Available on select lease terms. Contact us to learn more!",
       "available_date": "12/25/2026",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -19702,7 +19765,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1102",
@@ -19710,7 +19773,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 591,
-      "asking_rent": 3045.0,
+      "asking_rent": 3050.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -19719,7 +19782,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -19870,7 +19933,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1601",
@@ -19878,7 +19941,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 656,
-      "asking_rent": 3425.0,
+      "asking_rent": 3440.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -19887,7 +19950,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -20122,7 +20185,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-09",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1903",
@@ -20130,7 +20193,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 624,
-      "asking_rent": 3135.0,
+      "asking_rent": 3260.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -20139,8 +20202,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-09",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
       "snapshot_date": "2026-06-21",
@@ -20185,7 +20248,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2001",
@@ -20193,7 +20256,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 631,
-      "asking_rent": 3030.0,
+      "asking_rent": 3035.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -20202,7 +20265,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -20266,7 +20329,7 @@
       "lease_months": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-06-08",
@@ -20395,7 +20458,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2312",
@@ -20403,7 +20466,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 870,
-      "asking_rent": 3565.0,
+      "asking_rent": 3570.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -20412,7 +20475,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-07-01",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -20815,7 +20878,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-08",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3006",
@@ -20823,7 +20886,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 807,
-      "asking_rent": 3690.0,
+      "asking_rent": 3600.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -20832,8 +20895,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
       "snapshot_date": "2026-11-23",
@@ -20920,7 +20983,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-15",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3105",
@@ -20928,7 +20991,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 618,
-      "asking_rent": 3510.0,
+      "asking_rent": 3475.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -20937,8 +21000,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-15",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
       "snapshot_date": "2026-07-15",
@@ -21004,7 +21067,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3208",
@@ -21021,7 +21084,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -21442,7 +21505,7 @@
       "lease_months": null,
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-07-27",
@@ -21529,7 +21592,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-05",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3901",
@@ -21537,7 +21600,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 637,
-      "asking_rent": 3180.0,
+      "asking_rent": 3185.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -21546,8 +21609,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-05",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
       "snapshot_date": "2026-07-11",
@@ -21571,7 +21634,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "4003",
@@ -21579,7 +21642,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 652,
-      "asking_rent": 3195.0,
+      "asking_rent": 3130.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -21588,11 +21651,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-16",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
-      "snapshot_date": "2026-12-13",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "4006",
@@ -21600,17 +21663,17 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 623,
-      "asking_rent": 3500.0,
+      "asking_rent": 3475.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
-      "available_date": "12/17/2026",
+      "available_date": "Now",
       "data_flag": "",
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-18",
-      "last_seen": "2026-12-13",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
       "snapshot_date": "2026-10-12",
@@ -21925,7 +21988,7 @@
       "lease_months": null,
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-11-24",
@@ -22114,7 +22177,7 @@
       "lease_months": null,
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-08-21",
@@ -22219,7 +22282,7 @@
       "lease_months": null,
       "first_seen": "2026-10-14",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-10-26",
@@ -22684,7 +22747,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "6103",
@@ -22692,7 +22755,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 732,
-      "asking_rent": 3510.0,
+      "asking_rent": 3520.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -22701,11 +22764,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-15",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "6311",
@@ -22713,7 +22776,7 @@
       "beds": 1,
       "baths": 1.0,
       "sqft": 635,
-      "asking_rent": 3305.0,
+      "asking_rent": 3240.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -22722,8 +22785,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
       "snapshot_date": "2026-07-13",
@@ -22765,7 +22828,7 @@
       "lease_months": null,
       "first_seen": "2026-10-30",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-12-17",
@@ -22786,7 +22849,7 @@
       "lease_months": null,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-06-21",
@@ -22810,7 +22873,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": null,
@@ -22827,7 +22890,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -22915,7 +22978,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "0908",
@@ -22923,7 +22986,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1083,
-      "asking_rent": 4945.0,
+      "asking_rent": 4920.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -22932,7 +22995,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -23020,7 +23083,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1110",
@@ -23028,7 +23091,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 934,
-      "asking_rent": 4285.0,
+      "asking_rent": 4300.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -23037,7 +23100,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-08-08",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -23062,7 +23125,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1206",
@@ -23070,7 +23133,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 983,
-      "asking_rent": 4520.0,
+      "asking_rent": 4545.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -23079,7 +23142,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -23335,7 +23398,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2409",
@@ -23343,7 +23406,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1014,
-      "asking_rent": 4585.0,
+      "asking_rent": 4600.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -23352,7 +23415,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -23419,7 +23482,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-11-13",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3002",
@@ -23427,7 +23490,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1056,
-      "asking_rent": 5065.0,
+      "asking_rent": 4935.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -23436,8 +23499,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-11-13",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
       "snapshot_date": "2026-12-17",
@@ -23458,7 +23521,7 @@
       "lease_months": null,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-07-08",
@@ -23503,7 +23566,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3310",
@@ -23511,7 +23574,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1047,
-      "asking_rent": 4720.0,
+      "asking_rent": 4695.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -23520,7 +23583,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -23671,7 +23734,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3607",
@@ -23679,7 +23742,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1071,
-      "asking_rent": 4845.0,
+      "asking_rent": 4820.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -23688,7 +23751,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -23734,7 +23797,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "3804",
@@ -23742,7 +23805,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1066,
-      "asking_rent": 5045.0,
+      "asking_rent": 5060.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -23751,7 +23814,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -23776,7 +23839,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "4102",
@@ -23784,7 +23847,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1025,
-      "asking_rent": 4765.0,
+      "asking_rent": 4790.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -23793,7 +23856,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -24049,7 +24112,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "4702",
@@ -24057,7 +24120,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1025,
-      "asking_rent": 4605.0,
+      "asking_rent": 4630.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -24066,7 +24129,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-08-05",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -24469,7 +24532,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "6110",
@@ -24477,7 +24540,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1048,
-      "asking_rent": 4955.0,
+      "asking_rent": 4980.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -24486,11 +24549,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "6204",
@@ -24498,7 +24561,7 @@
       "beds": 2,
       "baths": 2.0,
       "sqft": 1031,
-      "asking_rent": 4990.0,
+      "asking_rent": 5015.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -24507,7 +24570,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -24616,7 +24679,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1113",
@@ -24624,7 +24687,7 @@
       "beds": 3,
       "baths": 2.0,
       "sqft": 1286,
-      "asking_rent": 5400.0,
+      "asking_rent": 5415.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -24633,7 +24696,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -24721,7 +24784,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1506",
@@ -24729,7 +24792,7 @@
       "beds": 3,
       "baths": 2.0,
       "sqft": 1158,
-      "asking_rent": 5250.0,
+      "asking_rent": 5265.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -24738,7 +24801,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -24763,7 +24826,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2109",
@@ -24780,7 +24843,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -24826,7 +24889,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2809",
@@ -24843,7 +24906,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -24952,7 +25015,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1001",
@@ -24960,7 +25023,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 488,
-      "asking_rent": 2835.0,
+      "asking_rent": 2850.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -24969,7 +25032,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -25012,6 +25075,27 @@
       "lease_months": null,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-17",
+      "active": 0
+    },
+    {
+      "snapshot_date": "2026-12-19",
+      "building": "Journal Squared",
+      "in_market": 1,
+      "unit": "1005",
+      "unit_type": "Studio",
+      "beds": 0,
+      "baths": 1.0,
+      "sqft": 498,
+      "asking_rent": 3060.0,
+      "net_effective_rent": null,
+      "price_basis": "asking",
+      "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
+      "available_date": "01/22/2027",
+      "data_flag": "",
+      "conc_months": null,
+      "lease_months": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -25309,7 +25393,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1213",
@@ -25317,7 +25401,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 487,
-      "asking_rent": 2900.0,
+      "asking_rent": 2915.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -25326,7 +25410,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -25348,7 +25432,7 @@
       "lease_months": null,
       "first_seen": "2026-11-19",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-09-25",
@@ -25393,7 +25477,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1404",
@@ -25401,7 +25485,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 400,
-      "asking_rent": 2845.0,
+      "asking_rent": 2815.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -25410,8 +25494,8 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
       "snapshot_date": "2026-06-11",
@@ -25561,7 +25645,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1505",
@@ -25569,7 +25653,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 558,
-      "asking_rent": 2930.0,
+      "asking_rent": 2945.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -25578,7 +25662,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -25603,7 +25687,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-13",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1508",
@@ -25611,7 +25695,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 621,
-      "asking_rent": 3175.0,
+      "asking_rent": 3150.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -25620,11 +25704,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-13",
-      "active": 0
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1509",
@@ -25632,7 +25716,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 622,
-      "asking_rent": 3135.0,
+      "asking_rent": 3150.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -25641,7 +25725,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -25852,7 +25936,7 @@
       "lease_months": null,
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-17",
-      "active": 1
+      "active": 0
     },
     {
       "snapshot_date": "2026-07-18",
@@ -25960,7 +26044,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "1811",
@@ -25968,7 +26052,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 474,
-      "asking_rent": 3005.0,
+      "asking_rent": 3020.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -25977,7 +26061,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -26233,7 +26317,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2311",
@@ -26241,7 +26325,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 436,
-      "asking_rent": 2960.0,
+      "asking_rent": 2975.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -26250,7 +26334,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -26275,7 +26359,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "2407",
@@ -26283,7 +26367,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 526,
-      "asking_rent": 3055.0,
+      "asking_rent": 3070.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -26292,7 +26376,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -26695,7 +26779,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "4511",
@@ -26703,7 +26787,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 573,
-      "asking_rent": 3065.0,
+      "asking_rent": 3080.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -26712,7 +26796,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -26842,7 +26926,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-17",
+      "snapshot_date": "2026-12-19",
       "building": "Journal Squared",
       "in_market": 1,
       "unit": "5409",
@@ -26850,7 +26934,7 @@
       "beds": 0,
       "baths": 1.0,
       "sqft": 467,
-      "asking_rent": 3030.0,
+      "asking_rent": 3045.0,
       "net_effective_rent": null,
       "price_basis": "asking",
       "concession_text": "Up to 1 mo free on SELECT units (term not stated)",
@@ -26859,7 +26943,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -29992,7 +30076,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet",
       "in_market": 1,
       "unit": null,
@@ -30009,7 +30093,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -30076,7 +30160,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet",
       "in_market": 1,
       "unit": null,
@@ -30093,7 +30177,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-08-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -30118,7 +30202,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet",
       "in_market": 1,
       "unit": null,
@@ -30135,11 +30219,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-08-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet",
       "in_market": 1,
       "unit": null,
@@ -30156,11 +30240,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet",
       "in_market": 1,
       "unit": null,
@@ -30177,11 +30261,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet",
       "in_market": 1,
       "unit": null,
@@ -30198,7 +30282,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -30223,7 +30307,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet",
       "in_market": 1,
       "unit": null,
@@ -30240,7 +30324,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -30307,7 +30391,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet",
       "in_market": 1,
       "unit": null,
@@ -30324,11 +30408,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet",
       "in_market": 1,
       "unit": null,
@@ -30345,11 +30429,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet 26",
       "in_market": 1,
       "unit": null,
@@ -30366,7 +30450,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -30391,7 +30475,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet 26",
       "in_market": 1,
       "unit": null,
@@ -30408,7 +30492,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -30454,7 +30538,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet 26",
       "in_market": 1,
       "unit": null,
@@ -30471,7 +30555,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -30496,7 +30580,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet 26",
       "in_market": 1,
       "unit": null,
@@ -30513,7 +30597,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -30559,7 +30643,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet 26",
       "in_market": 1,
       "unit": null,
@@ -30576,11 +30660,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet 26",
       "in_market": 1,
       "unit": null,
@@ -30597,7 +30681,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -30622,7 +30706,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet 26",
       "in_market": 1,
       "unit": null,
@@ -30639,11 +30723,11 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "Rivet 26",
       "in_market": 1,
       "unit": null,
@@ -30660,7 +30744,7 @@
       "conc_months": null,
       "lease_months": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -34444,7 +34528,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "1509",
@@ -34461,7 +34545,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -34885,7 +34969,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "2125",
@@ -34902,7 +34986,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -34927,7 +35011,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "2219",
@@ -34944,7 +35028,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -35032,7 +35116,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "2626",
@@ -35049,7 +35133,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -35116,7 +35200,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "418",
@@ -35133,7 +35217,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -35368,7 +35452,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "PH05",
@@ -35385,11 +35469,11 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "PH07",
@@ -35406,7 +35490,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -35473,7 +35557,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "2008",
@@ -35490,7 +35574,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-06-08",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -35557,7 +35641,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "502",
@@ -35574,7 +35658,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-07-30",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -35641,7 +35725,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "1715",
@@ -35658,7 +35742,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -36124,7 +36208,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "2021",
@@ -36141,7 +36225,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-08-26",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -36334,7 +36418,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "2422",
@@ -36351,7 +36435,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -36376,7 +36460,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "2513",
@@ -36393,7 +36477,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-09-14",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -36544,7 +36628,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "2801",
@@ -36561,7 +36645,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -36775,7 +36859,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "PH04",
@@ -36792,11 +36876,11 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "PH17",
@@ -36813,11 +36897,11 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Greyson",
       "in_market": 1,
       "unit": "PH24",
@@ -36834,7 +36918,7 @@
       "conc_months": 2,
       "lease_months": 24,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -37636,7 +37720,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "0505",
@@ -37653,7 +37737,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -37741,7 +37825,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "0713",
@@ -37758,7 +37842,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -37804,7 +37888,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1005",
@@ -37821,7 +37905,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -37846,7 +37930,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1017",
@@ -37863,11 +37947,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1302S",
@@ -37884,7 +37968,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -38098,7 +38182,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1402N",
@@ -38115,7 +38199,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -38140,7 +38224,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1405S",
@@ -38157,11 +38241,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1406S",
@@ -38178,7 +38262,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -38434,7 +38518,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1610N",
@@ -38451,7 +38535,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -38581,7 +38665,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1701S",
@@ -38598,7 +38682,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -38875,7 +38959,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1905N",
@@ -38892,7 +38976,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-26",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -39043,7 +39127,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "2105S",
@@ -39060,7 +39144,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-07-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -39526,7 +39610,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "2510S",
@@ -39543,7 +39627,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -40051,7 +40135,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "2913N",
@@ -40068,7 +40152,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -40093,7 +40177,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3009N",
@@ -40110,7 +40194,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -40660,7 +40744,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3610S",
@@ -40677,7 +40761,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -41311,7 +41395,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4011N",
@@ -41328,7 +41412,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -41458,7 +41542,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4111S",
@@ -41475,7 +41559,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-29",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -41899,7 +41983,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4505N",
@@ -41916,7 +42000,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-07-01",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -42256,7 +42340,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4711S",
@@ -42273,7 +42357,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -42508,7 +42592,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4905N",
@@ -42525,7 +42609,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-08",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -42592,7 +42676,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4910N",
@@ -42609,7 +42693,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -42907,7 +42991,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5110N",
@@ -42924,7 +43008,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -43180,7 +43264,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5309S",
@@ -43197,7 +43281,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-07-09",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -43222,7 +43306,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5310S",
@@ -43239,7 +43323,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -43390,7 +43474,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5409N",
@@ -43407,7 +43491,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -43579,7 +43663,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5506N",
@@ -43596,7 +43680,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -43663,7 +43747,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5513N",
@@ -43680,7 +43764,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -43936,7 +44020,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5712S",
@@ -43953,7 +44037,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -43999,7 +44083,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5802S",
@@ -44016,7 +44100,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-07-09",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -44062,7 +44146,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5809S",
@@ -44079,11 +44163,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5810S",
@@ -44100,7 +44184,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -44629,7 +44713,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6102S",
@@ -44646,7 +44730,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -44734,7 +44818,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6111S",
@@ -44751,11 +44835,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6113N",
@@ -44772,11 +44856,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6113S",
@@ -44793,7 +44877,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-10-09",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -44860,7 +44944,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6209N",
@@ -44877,7 +44961,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -45070,7 +45154,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6306N",
@@ -45087,7 +45171,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -45112,7 +45196,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6309N",
@@ -45129,11 +45213,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6310N",
@@ -45150,7 +45234,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -45196,7 +45280,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "0501",
@@ -45213,7 +45297,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -45259,7 +45343,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1314N",
@@ -45276,7 +45360,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -45364,7 +45448,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1607S",
@@ -45381,7 +45465,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-12",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -45847,7 +45931,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3514N",
@@ -45864,7 +45948,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -46162,7 +46246,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4407S",
@@ -46179,7 +46263,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -46246,7 +46330,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4614S",
@@ -46263,7 +46347,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -46330,7 +46414,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4914N",
@@ -46347,7 +46431,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -46498,7 +46582,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5214S",
@@ -46515,7 +46599,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -46624,7 +46708,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5814N",
@@ -46641,7 +46725,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -46666,7 +46750,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5914S",
@@ -46683,7 +46767,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -46918,7 +47002,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "0803",
@@ -46935,11 +47019,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-08",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "0906",
@@ -46956,7 +47040,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -47065,7 +47149,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "0210",
@@ -47082,7 +47166,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -47569,7 +47653,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "0908",
@@ -47586,7 +47670,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -47653,7 +47737,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1004",
@@ -47670,7 +47754,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-07-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -47821,7 +47905,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1308N",
@@ -47838,7 +47922,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -48220,7 +48304,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "1715N",
@@ -48237,7 +48321,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -48554,6 +48638,27 @@
       "first_seen": "2026-07-23",
       "last_seen": "2026-07-29",
       "active": 0
+    },
+    {
+      "snapshot_date": "2026-12-19",
+      "building": "The Journal",
+      "in_market": 1,
+      "unit": "2403N",
+      "unit_type": "Studio",
+      "beds": 0,
+      "baths": 1.0,
+      "sqft": 461,
+      "asking_rent": 3286.0,
+      "net_effective_rent": 2957.0,
+      "price_basis": "net+derived_gross",
+      "concession_text": "UP TO 2 MONTHS FREE*",
+      "available_date": null,
+      "data_flag": "",
+      "conc_months": 2,
+      "lease_months": 20,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "active": 1
     },
     {
       "snapshot_date": "2026-11-02",
@@ -48955,7 +49060,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3015N",
@@ -48972,7 +49077,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-24",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -48997,7 +49102,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3203N",
@@ -49014,7 +49119,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-30",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -49165,7 +49270,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3504N",
@@ -49182,7 +49287,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -49228,7 +49333,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3703N",
@@ -49245,7 +49350,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -49333,7 +49438,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3708S",
@@ -49350,7 +49455,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -49417,7 +49522,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "3903N",
@@ -49434,7 +49539,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-07-09",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -49606,7 +49711,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4104N",
@@ -49623,7 +49728,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -49942,7 +50047,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4603S",
@@ -49959,7 +50064,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -50131,7 +50236,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4808S",
@@ -50148,7 +50253,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -50236,7 +50341,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "4904S",
@@ -50253,7 +50358,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-07-29",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -50404,7 +50509,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5003S",
@@ -50421,7 +50526,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -50866,7 +50971,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5404S",
@@ -50883,7 +50988,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -51118,7 +51223,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5715S",
@@ -51135,11 +51240,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5803S",
@@ -51156,7 +51261,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -51349,7 +51454,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "5908S",
@@ -51366,7 +51471,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -51538,7 +51643,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6104S",
@@ -51555,11 +51660,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6108N",
@@ -51576,7 +51681,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-05",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -51601,7 +51706,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6204N",
@@ -51618,7 +51723,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-26",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -51664,7 +51769,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6215S",
@@ -51681,7 +51786,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-08-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -51706,7 +51811,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6303N",
@@ -51723,11 +51828,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6303S",
@@ -51744,11 +51849,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6304N",
@@ -51765,11 +51870,11 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-07-23",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6304S",
@@ -51786,7 +51891,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
@@ -51832,7 +51937,7 @@
       "active": 0
     },
     {
-      "snapshot_date": "2026-12-18",
+      "snapshot_date": "2026-12-19",
       "building": "The Journal",
       "in_market": 1,
       "unit": "6315N",
@@ -51849,7 +51954,7 @@
       "conc_months": 2,
       "lease_months": 20,
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "active": 1
     },
     {
