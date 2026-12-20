@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T16:06:46+00:00",
-  "as_of": "2026-12-19",
+  "generated_at": "2026-12-20T16:22:46+00:00",
+  "as_of": "2026-12-20",
   "buildings": [
     {
       "id": "house_100",
@@ -1098,7 +1098,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "journal-square",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
           "count": 10,
@@ -2045,6 +2045,11 @@
           "date": "2026-12-19",
           "n": 16,
           "ne": 3291
+        },
+        {
+          "date": "2026-12-20",
+          "n": 16,
+          "ne": 3291
         }
       ]
     },
@@ -2072,7 +2077,7 @@
       "concession_pct": 0.0714,
       "conc_derived_pct": 0.0715,
       "submarket": "journal-square",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "2BR": {
           "count": 1,
@@ -2773,6 +2778,11 @@
           "date": "2026-12-19",
           "n": 1,
           "ne": 3867
+        },
+        {
+          "date": "2026-12-20",
+          "n": 1,
+          "ne": 3867
         }
       ]
     },
@@ -3009,7 +3019,7 @@
       "concession_pct": 0.0769,
       "conc_derived_pct": 0.0769,
       "submarket": "journal-square",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
           "count": 3,
@@ -3976,6 +3986,11 @@
           "date": "2026-12-19",
           "n": 13,
           "ne": 2800
+        },
+        {
+          "date": "2026-12-20",
+          "n": 13,
+          "ne": 2800
         }
       ]
     },
@@ -4026,12 +4041,12 @@
       "method": "dom_read",
       "source_url": "https://www.505summit.com/availability",
       "portal_url": null,
-      "available_now": 18,
+      "available_now": 17,
       "concession_text": "*All rents reflect net effective pricing with 1.5 months free on a 16 month lease. Limited time offer.",
       "concession_pct": 0.1042,
       "conc_derived_pct": 0.0924,
       "submarket": "journal-square",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
           "count": 5,
@@ -4060,17 +4075,17 @@
           "psf_n": 7
         },
         "Studio": {
-          "count": 6,
-          "asking_avg": 3334,
-          "net_avg": 3026,
-          "sqft_avg": 570,
+          "count": 5,
+          "asking_avg": 3350,
+          "net_avg": 3041,
+          "sqft_avg": 560,
           "asking_min": 3126,
           "asking_max": 3581,
           "net_min": 2838,
           "net_max": 3251,
-          "asking_psf": 71.1,
-          "net_psf": 64.55,
-          "psf_n": 6
+          "asking_psf": 72.79,
+          "net_psf": 66.09,
+          "psf_n": 5
         }
       },
       "history": [
@@ -5018,6 +5033,11 @@
           "date": "2026-12-19",
           "n": 18,
           "ne": 3913
+        },
+        {
+          "date": "2026-12-20",
+          "n": 17,
+          "ne": 3970
         }
       ]
     },
@@ -7085,7 +7105,7 @@
       "address": "425 Summit Ave, Jersey City, NJ",
       "lat": 40.730042,
       "lng": -74.061893,
-      "phys_recorded": 111,
+      "phys_recorded": 112,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -7102,33 +7122,33 @@
       "concession_pct": 0.0833,
       "conc_derived_pct": 0.0834,
       "submarket": "journal-square",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
-          "count": 5,
-          "asking_avg": 3300,
-          "net_avg": 3024,
-          "sqft_avg": 605,
+          "count": 4,
+          "asking_avg": 3296,
+          "net_avg": 3021,
+          "sqft_avg": 603,
           "asking_min": 3200,
           "asking_max": 3440,
           "net_min": 2933,
           "net_max": 3153,
-          "asking_psf": 65.83,
-          "net_psf": 60.33,
-          "psf_n": 5
+          "asking_psf": 66.03,
+          "net_psf": 60.52,
+          "psf_n": 4
         },
         "2BR": {
-          "count": 1,
-          "asking_avg": 5350,
-          "net_avg": 4904,
-          "sqft_avg": 972,
-          "asking_min": 5350,
+          "count": 2,
+          "asking_avg": 5250,
+          "net_avg": 4812,
+          "sqft_avg": 1050,
+          "asking_min": 5150,
           "asking_max": 5350,
-          "net_min": 4904,
+          "net_min": 4720,
           "net_max": 4904,
-          "asking_psf": 66.05,
-          "net_psf": 60.54,
-          "psf_n": 1
+          "asking_psf": 60.39,
+          "net_psf": 55.36,
+          "psf_n": 2
         },
         "Studio": {
           "count": 4,
@@ -8089,6 +8109,11 @@
           "date": "2026-12-19",
           "n": 10,
           "ne": 3130
+        },
+        {
+          "date": "2026-12-20",
+          "n": 10,
+          "ne": 3299
         }
       ]
     },
@@ -8371,7 +8396,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "journal-square",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
           "count": 4,
@@ -9358,6 +9383,11 @@
           "date": "2026-12-19",
           "n": 13,
           "ne": 3436
+        },
+        {
+          "date": "2026-12-20",
+          "n": 13,
+          "ne": 3436
         }
       ]
     },
@@ -9368,7 +9398,7 @@
       "address": "615 Pavonia Ave, Jersey City, NJ",
       "lat": 40.732315,
       "lng": -74.060474,
-      "phys_recorded": 286,
+      "phys_recorded": 288,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -9385,31 +9415,31 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "journal-square",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
           "count": 14,
-          "asking_avg": 3376,
+          "asking_avg": 3424,
           "net_avg": null,
-          "sqft_avg": 670,
-          "asking_min": 3035,
+          "sqft_avg": 675,
+          "asking_min": 3045,
           "asking_max": 4050,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 60.91,
+          "asking_psf": 61.26,
           "net_psf": null,
           "psf_n": 14
         },
         "2BR": {
           "count": 12,
-          "asking_avg": 4774,
+          "asking_avg": 4788,
           "net_avg": null,
           "sqft_avg": 1032,
           "asking_min": 4300,
           "asking_max": 5060,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 55.52,
+          "asking_psf": 55.68,
           "net_psf": null,
           "psf_n": 12
         },
@@ -9428,14 +9458,14 @@
         },
         "Studio": {
           "count": 12,
-          "asking_avg": 3006,
+          "asking_avg": 3030,
           "net_avg": null,
-          "sqft_avg": 512,
-          "asking_min": 2815,
-          "asking_max": 3150,
+          "sqft_avg": 503,
+          "asking_min": 2820,
+          "asking_max": 3260,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 71.35,
+          "asking_psf": 73.13,
           "net_psf": null,
           "psf_n": 12
         }
@@ -10375,6 +10405,11 @@
           "date": "2026-12-19",
           "n": 42,
           "ne": 3903
+        },
+        {
+          "date": "2026-12-20",
+          "n": 42,
+          "ne": 3929
         }
       ]
     },
@@ -12347,7 +12382,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "west-side",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
           "count": 6,
@@ -13134,6 +13169,11 @@
           "date": "2026-12-19",
           "n": 9,
           "ne": 2480
+        },
+        {
+          "date": "2026-12-20",
+          "n": 9,
+          "ne": 2480
         }
       ]
     },
@@ -13161,7 +13201,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "west-side",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
           "count": 6,
@@ -13946,6 +13986,11 @@
         },
         {
           "date": "2026-12-19",
+          "n": 12,
+          "ne": 2624
+        },
+        {
+          "date": "2026-12-20",
           "n": 12,
           "ne": 2624
         }
@@ -15045,7 +15090,7 @@
       "concession_pct": 0.0909,
       "conc_derived_pct": 0.0909,
       "submarket": "journal-square",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
           "count": 7,
@@ -16045,6 +16090,11 @@
           "date": "2026-12-19",
           "n": 17,
           "ne": 3508
+        },
+        {
+          "date": "2026-12-20",
+          "n": 17,
+          "ne": 3508
         }
       ]
     },
@@ -16337,25 +16387,25 @@
       "method": "dom_read",
       "source_url": "https://www.journaljc.com/availability",
       "portal_url": null,
-      "available_now": 82,
+      "available_now": 78,
       "concession_text": "UP TO 2 MONTHS FREE*",
       "concession_pct": 0.1,
       "conc_derived_pct": 0.1001,
       "submarket": "journal-square",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "by_type": {
         "1BR": {
-          "count": 40,
-          "asking_avg": 4011,
-          "net_avg": 3609,
-          "sqft_avg": 715,
-          "asking_min": 3636,
+          "count": 37,
+          "asking_avg": 4027,
+          "net_avg": 3624,
+          "sqft_avg": 718,
+          "asking_min": 3686,
           "asking_max": 4576,
-          "net_min": 3272,
+          "net_min": 3317,
           "net_max": 4118,
-          "asking_psf": 67.66,
-          "net_psf": 60.89,
-          "psf_n": 40
+          "asking_psf": 67.63,
+          "net_psf": 60.86,
+          "psf_n": 37
         },
         "2BR": {
           "count": 10,
@@ -16384,9 +16434,9 @@
           "psf_n": 2
         },
         "Studio": {
-          "count": 30,
-          "asking_avg": 3413,
-          "net_avg": 3071,
+          "count": 29,
+          "asking_avg": 3417,
+          "net_avg": 3075,
           "sqft_avg": 448,
           "asking_min": 3116,
           "asking_max": 3656,
@@ -16394,7 +16444,7 @@
           "net_max": 3290,
           "asking_psf": 92.1,
           "net_psf": 82.88,
-          "psf_n": 30
+          "psf_n": 29
         }
       },
       "history": [
@@ -17342,6 +17392,11 @@
           "date": "2026-12-19",
           "n": 82,
           "ne": 3711
+        },
+        {
+          "date": "2026-12-20",
+          "n": 78,
+          "ne": 3732
         }
       ]
     },
@@ -22638,6 +22693,31 @@
       "note": "Auto from daily ingest.",
       "all_asking": 3752.0,
       "all_net": 3589.0
+    },
+    {
+      "date": "2026-12-20",
+      "total_available": 228,
+      "by_type": {
+        "1BR": {
+          "asking": 3545.0,
+          "net": 3512.0
+        },
+        "2BR": {
+          "asking": 5125.0,
+          "net": 5125.0
+        },
+        "3BR": {
+          "asking": 6157.0,
+          "net": 5960.0
+        },
+        "Studio": {
+          "asking": 3090.0,
+          "net": 2945.0
+        }
+      },
+      "note": "Auto from daily ingest.",
+      "all_asking": 3768.0,
+      "all_net": 3614.0
     }
   ],
   "unit_mix": [
@@ -22837,21 +22917,21 @@
   "avg_unit_sf": [
     {
       "t": "Studio",
-      "n": 511,
+      "n": 512,
       "avg_sqft": 479.0,
       "min_sqft": 374,
       "max_sqft": 660
     },
     {
       "t": "1BR",
-      "n": 773,
+      "n": 774,
       "avg_sqft": 706.0,
       "min_sqft": 517,
       "max_sqft": 1117
     },
     {
       "t": "2BR",
-      "n": 301,
+      "n": 302,
       "avg_sqft": 1055.0,
       "min_sqft": 805,
       "max_sqft": 1415
@@ -22865,34 +22945,34 @@
     }
   ],
   "data_quality": {
-    "checked_at": "2026-12-19T16:06:46+00:00",
+    "checked_at": "2026-12-20T16:22:46+00:00",
     "errors": [],
     "warnings": [
-      "Atlas: no listings captured on 2026-12-19 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "134 Baldwin: no listings captured on 2026-12-19 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Birch House: no listings captured on 2026-12-19 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Bisby: no listings captured on 2026-12-19 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "CityLine East: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "CityLine West: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "DVORA 175: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "829 Garfield: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "235 Grand: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Haus25: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "The Hazel: no listings captured on 2026-12-19 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "100 House: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "295J: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "55 Jordan: no listings captured on 2026-12-19 (last seen 2026-09-01) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "351 Marin: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "MetroVue: no listings captured on 2026-12-19 (last seen 2026-11-06) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Oliver on the Hudson: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "One Grove: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Orchard: no listings captured on 2026-12-19 (last seen 2026-07-24) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Radio Lofts: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Sawyer: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "The Agnes: no listings captured on 2026-12-19 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "The Devan: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "The Enclave: no listings captured on 2026-12-19 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "VYV North Tower: no listings captured on 2026-12-19 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log)."
+      "Atlas: no listings captured on 2026-12-20 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "134 Baldwin: no listings captured on 2026-12-20 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Birch House: no listings captured on 2026-12-20 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Bisby: no listings captured on 2026-12-20 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "CityLine East: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "CityLine West: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "DVORA 175: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "829 Garfield: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "235 Grand: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Haus25: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "The Hazel: no listings captured on 2026-12-20 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "100 House: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "295J: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "55 Jordan: no listings captured on 2026-12-20 (last seen 2026-09-01) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "351 Marin: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "MetroVue: no listings captured on 2026-12-20 (last seen 2026-11-06) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Oliver on the Hudson: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "One Grove: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Orchard: no listings captured on 2026-12-20 (last seen 2026-07-24) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Radio Lofts: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Sawyer: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "The Agnes: no listings captured on 2026-12-20 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "The Devan: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "The Enclave: no listings captured on 2026-12-20 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "VYV North Tower: no listings captured on 2026-12-20 (last seen 2026-08-18) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log)."
     ],
     "quarantined_units": 0,
     "policy": "Units failing hard invariants (net > asking, implausible rents) are excluded from every average and listed as errors."
