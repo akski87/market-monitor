@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T20:31:16+00:00",
-  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T18:29:34+00:00",
+  "as_of": "2026-12-22",
   "buildings": [
     {
       "id": "park_place_101",
@@ -9,7 +9,7 @@
       "address": "101 Washington Blvd, Stamford, CT 06902",
       "lat": 41.04049,
       "lng": -73.5413,
-      "phys_recorded": 16,
+      "phys_recorded": 17,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -21,25 +21,25 @@
       "method": "wordpress_html",
       "source_url": "https://www.101parkplace.com/floorplans/",
       "portal_url": null,
-      "available_now": 9,
+      "available_now": 10,
       "concession_text": null,
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "by_type": {
         "1BR": {
-          "count": 8,
-          "asking_avg": 2575,
+          "count": 9,
+          "asking_avg": 2578,
           "net_avg": null,
-          "sqft_avg": 686,
+          "sqft_avg": 688,
           "asking_min": 2400,
           "asking_max": 2600,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 45.25,
+          "asking_psf": 45.14,
           "net_psf": null,
-          "psf_n": 8
+          "psf_n": 9
         },
         "3BR": {
           "count": 1,
@@ -850,6 +850,11 @@
           "date": "2026-12-21",
           "n": 9,
           "ne": 2828
+        },
+        {
+          "date": "2026-12-22",
+          "n": 10,
+          "ne": 2805
         }
       ]
     },
@@ -1093,7 +1098,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "by_type": {
         "1BR": {
           "count": 5,
@@ -1930,6 +1935,11 @@
           "date": "2026-12-21",
           "n": 17,
           "ne": 2815
+        },
+        {
+          "date": "2026-12-22",
+          "n": 17,
+          "ne": 2815
         }
       ]
     },
@@ -1952,49 +1962,49 @@
       "method": "appfolio_html",
       "source_url": "https://bltliveworkplay.appfolio.com/listings",
       "portal_url": null,
-      "available_now": 33,
+      "available_now": 30,
       "concession_text": null,
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "by_type": {
         "1BR": {
-          "count": 9,
-          "asking_avg": 3225,
+          "count": 8,
+          "asking_avg": 3286,
           "net_avg": null,
-          "sqft_avg": 798,
-          "asking_min": 2727,
-          "asking_max": 4255,
+          "sqft_avg": 797,
+          "asking_min": 2743,
+          "asking_max": 4275,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 48.69,
+          "asking_psf": 49.68,
           "net_psf": null,
-          "psf_n": 9
+          "psf_n": 8
         },
         "2BR": {
-          "count": 19,
-          "asking_avg": 4683,
+          "count": 17,
+          "asking_avg": 4689,
           "net_avg": null,
-          "sqft_avg": 1217,
-          "asking_min": 3658,
-          "asking_max": 6673,
+          "sqft_avg": 1190,
+          "asking_min": 3649,
+          "asking_max": 6664,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 46.34,
+          "asking_psf": 47.22,
           "net_psf": null,
-          "psf_n": 19
+          "psf_n": 17
         },
         "3BR": {
           "count": 4,
-          "asking_avg": 5552,
+          "asking_avg": 5542,
           "net_avg": null,
           "sqft_avg": 1510,
-          "asking_min": 5354,
-          "asking_max": 5884,
+          "asking_min": 5344,
+          "asking_max": 5874,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 44.12,
+          "asking_psf": 44.04,
           "net_psf": null,
           "psf_n": 4
         },
@@ -2812,6 +2822,11 @@
           "date": "2026-12-21",
           "n": 33,
           "ne": 4327
+        },
+        {
+          "date": "2026-12-22",
+          "n": 30,
+          "ne": 4358
         }
       ]
     },
@@ -2822,7 +2837,7 @@
       "address": "2 Harbor Point Rd S, Stamford, CT 06902",
       "lat": 41.037815,
       "lng": -73.541928,
-      "phys_recorded": 41,
+      "phys_recorded": 42,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -2834,36 +2849,36 @@
       "method": "appfolio_html",
       "source_url": "https://bltliveworkplay.appfolio.com/listings",
       "portal_url": null,
-      "available_now": 9,
+      "available_now": 10,
       "concession_text": null,
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "by_type": {
         "1BR": {
-          "count": 5,
-          "asking_avg": 3427,
+          "count": 6,
+          "asking_avg": 3517,
           "net_avg": null,
-          "sqft_avg": 872,
-          "asking_min": 3215,
-          "asking_max": 3862,
+          "sqft_avg": 914,
+          "asking_min": 3207,
+          "asking_max": 4007,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 48.02,
+          "asking_psf": 47.03,
           "net_psf": null,
-          "psf_n": 5
+          "psf_n": 6
         },
         "2BR": {
           "count": 4,
-          "asking_avg": 5938,
+          "asking_avg": 5930,
           "net_avg": null,
           "sqft_avg": 1407,
-          "asking_min": 5370,
-          "asking_max": 6761,
+          "asking_min": 5361,
+          "asking_max": 6753,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 50.84,
+          "asking_psf": 50.77,
           "net_psf": null,
           "psf_n": 4
         }
@@ -3668,6 +3683,11 @@
           "date": "2026-12-21",
           "n": 9,
           "ne": 4543
+        },
+        {
+          "date": "2026-12-22",
+          "n": 10,
+          "ne": 4482
         }
       ]
     },
@@ -3757,7 +3777,7 @@
       "address": "880 Pacific St, Stamford, CT 06902",
       "lat": 41.039681,
       "lng": -73.542065,
-      "phys_recorded": 73,
+      "phys_recorded": 74,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -3769,38 +3789,38 @@
       "method": "appfolio_html",
       "source_url": "https://bltliveworkplay.appfolio.com/listings",
       "portal_url": null,
-      "available_now": 20,
+      "available_now": 21,
       "concession_text": null,
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "by_type": {
         "1BR": {
           "count": 10,
-          "asking_avg": 3456,
+          "asking_avg": 3383,
           "net_avg": null,
-          "sqft_avg": 802,
-          "asking_min": 3092,
-          "asking_max": 3847,
+          "sqft_avg": 768,
+          "asking_min": 3083,
+          "asking_max": 3644,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 52.51,
+          "asking_psf": 53.08,
           "net_psf": null,
           "psf_n": 10
         },
         "2BR": {
-          "count": 10,
-          "asking_avg": 5214,
+          "count": 11,
+          "asking_avg": 5264,
           "net_avg": null,
-          "sqft_avg": 1206,
-          "asking_min": 4854,
-          "asking_max": 5762,
+          "sqft_avg": 1200,
+          "asking_min": 4853,
+          "asking_max": 5775,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 52.11,
+          "asking_psf": 52.91,
           "net_psf": null,
-          "psf_n": 10
+          "psf_n": 11
         }
       },
       "history": [
@@ -4603,6 +4623,11 @@
           "date": "2026-12-21",
           "n": 20,
           "ne": 4335
+        },
+        {
+          "date": "2026-12-22",
+          "n": 21,
+          "ne": 4368
         }
       ]
     },
@@ -4856,7 +4881,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "by_type": {
         "1BR": {
           "count": 3,
@@ -5680,6 +5705,11 @@
           "date": "2026-12-21",
           "n": 8,
           "ne": 3522
+        },
+        {
+          "date": "2026-12-22",
+          "n": 8,
+          "ne": 3522
         }
       ]
     },
@@ -5690,7 +5720,7 @@
       "address": "100-110 Commons Park N, Stamford, CT 06902",
       "lat": 41.041613,
       "lng": -73.541943,
-      "phys_recorded": 57,
+      "phys_recorded": 58,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -5702,36 +5732,36 @@
       "method": "appfolio_html",
       "source_url": "https://bltliveworkplay.appfolio.com/listings",
       "portal_url": null,
-      "available_now": 23,
+      "available_now": 24,
       "concession_text": null,
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "by_type": {
         "1BR": {
-          "count": 10,
-          "asking_avg": 2746,
+          "count": 11,
+          "asking_avg": 2749,
           "net_avg": null,
-          "sqft_avg": 808,
-          "asking_min": 2426,
-          "asking_max": 3205,
+          "sqft_avg": 816,
+          "asking_min": 2424,
+          "asking_max": 3203,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 41.05,
+          "asking_psf": 40.7,
           "net_psf": null,
-          "psf_n": 10
+          "psf_n": 11
         },
         "2BR": {
           "count": 13,
-          "asking_avg": 3456,
+          "asking_avg": 3460,
           "net_avg": null,
           "sqft_avg": 1151,
-          "asking_min": 3223,
+          "asking_min": 3228,
           "asking_max": 3645,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 36.15,
+          "asking_psf": 36.19,
           "net_psf": null,
           "psf_n": 13
         }
@@ -6536,6 +6566,11 @@
           "date": "2026-12-21",
           "n": 23,
           "ne": 3147
+        },
+        {
+          "date": "2026-12-22",
+          "n": 24,
+          "ne": 3134
         }
       ]
     },
@@ -6546,7 +6581,7 @@
       "address": "900 Pacific St, Stamford, CT 06902",
       "lat": 41.039688,
       "lng": -73.54204,
-      "phys_recorded": 33,
+      "phys_recorded": 35,
       "phys_modeled": false,
       "phys_lines": 0,
       "phys_plans": 0,
@@ -6558,38 +6593,51 @@
       "method": "appfolio_html",
       "source_url": "https://bltliveworkplay.appfolio.com/listings",
       "portal_url": null,
-      "available_now": 8,
+      "available_now": 10,
       "concession_text": null,
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "by_type": {
         "1BR": {
-          "count": 4,
-          "asking_avg": 3666,
+          "count": 5,
+          "asking_avg": 3722,
           "net_avg": null,
-          "sqft_avg": 809,
-          "asking_min": 3482,
-          "asking_max": 3923,
+          "sqft_avg": 811,
+          "asking_min": 3487,
+          "asking_max": 3928,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 54.52,
+          "asking_psf": 55.22,
           "net_psf": null,
-          "psf_n": 4
+          "psf_n": 5
         },
         "2BR": {
           "count": 4,
-          "asking_avg": 6199,
+          "asking_avg": 6189,
           "net_avg": null,
           "sqft_avg": 1380,
-          "asking_min": 5418,
-          "asking_max": 7062,
+          "asking_min": 5408,
+          "asking_max": 7052,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 53.79,
+          "asking_psf": 53.71,
           "net_psf": null,
           "psf_n": 4
+        },
+        "Studio": {
+          "count": 1,
+          "asking_avg": 3286,
+          "net_avg": null,
+          "sqft_avg": 761,
+          "asking_min": 3286,
+          "asking_max": 3286,
+          "net_min": null,
+          "net_max": null,
+          "asking_psf": 51.82,
+          "net_psf": null,
+          "psf_n": 1
         }
       },
       "history": [
@@ -7392,6 +7440,11 @@
           "date": "2026-12-21",
           "n": 8,
           "ne": 4932
+        },
+        {
+          "date": "2026-12-22",
+          "n": 10,
+          "ne": 4665
         }
       ]
     },
@@ -12066,27 +12119,52 @@
       "note": "Auto from daily ingest.",
       "all_asking": 3809.0,
       "all_net": null
+    },
+    {
+      "date": "2026-12-22",
+      "total_available": 130,
+      "by_type": {
+        "1BR": {
+          "asking": 3056.0,
+          "net": null
+        },
+        "2BR": {
+          "asking": 4542.0,
+          "net": null
+        },
+        "3BR": {
+          "asking": 5403.0,
+          "net": null
+        },
+        "Studio": {
+          "asking": 2438.0,
+          "net": null
+        }
+      },
+      "note": "Auto from daily ingest.",
+      "all_asking": 3794.0,
+      "all_net": null
     }
   ],
   "unit_mix": [],
   "avg_unit_sf": [
     {
       "t": "Studio",
-      "n": 12,
-      "avg_sqft": 580.0,
+      "n": 13,
+      "avg_sqft": 594.0,
       "min_sqft": 430,
-      "max_sqft": 709
+      "max_sqft": 761
     },
     {
       "t": "1BR",
-      "n": 267,
-      "avg_sqft": 796.0,
+      "n": 271,
+      "avg_sqft": 797.0,
       "min_sqft": 552,
       "max_sqft": 1218
     },
     {
       "t": "2BR",
-      "n": 187,
+      "n": 188,
       "avg_sqft": 1218.0,
       "min_sqft": 899,
       "max_sqft": 2114
@@ -12100,15 +12178,15 @@
     }
   ],
   "data_quality": {
-    "checked_at": "2026-12-21T20:31:16+00:00",
+    "checked_at": "2026-12-22T18:29:34+00:00",
     "errors": [],
     "warnings": [
-      "Beacon Harbor Point: no listings captured on 2026-12-21 (last seen 2026-07-13) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Harbor Landing: no listings captured on 2026-12-21 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "111 Harbor Point: no listings captured on 2026-12-21 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Postmark: no listings captured on 2026-12-21 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "The Key at Yale & Towne: no listings captured on 2026-12-21 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Vault: no listings captured on 2026-12-21 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log)."
+      "Beacon Harbor Point: no listings captured on 2026-12-22 (last seen 2026-07-13) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Harbor Landing: no listings captured on 2026-12-22 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "111 Harbor Point: no listings captured on 2026-12-22 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Postmark: no listings captured on 2026-12-22 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "The Key at Yale & Towne: no listings captured on 2026-12-22 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Vault: no listings captured on 2026-12-22 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log)."
     ],
     "quarantined_units": 0,
     "policy": "Units failing hard invariants (net > asking, implausible rents) are excluded from every average and listed as errors."
