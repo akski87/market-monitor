@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:25:20+00:00",
+  "generated_at": "2026-12-23T18:16:54+00:00",
   "buildings": [
     {
       "id": "urby",
@@ -259,6 +259,12 @@
           "sqft": null
         },
         {
+          "unit": "1802",
+          "beds": 2,
+          "baths": 2,
+          "sqft": null
+        },
+        {
           "unit": "1804",
           "beds": 0,
           "baths": 1,
@@ -388,6 +394,12 @@
           "unit": "2114",
           "beds": 2,
           "baths": 2,
+          "sqft": null
+        },
+        {
+          "unit": "2115",
+          "beds": 0,
+          "baths": 1,
           "sqft": null
         },
         {
@@ -2169,6 +2181,12 @@
           "beds": 1,
           "baths": 1,
           "sqft": 684
+        },
+        {
+          "unit": "5301",
+          "beds": 0,
+          "baths": 1,
+          "sqft": 510
         },
         {
           "unit": "5304",
@@ -5900,6 +5918,12 @@
       "total_units": 390,
       "recorded": [
         {
+          "unit": "0203",
+          "beds": 2,
+          "baths": 2,
+          "sqft": 1022
+        },
+        {
           "unit": "0204",
           "beds": 0,
           "baths": 1.0,
@@ -6594,6 +6618,12 @@
           "beds": 0,
           "baths": 1.0,
           "sqft": 510
+        },
+        {
+          "unit": "2610",
+          "beds": 0,
+          "baths": 1,
+          "sqft": 374
         },
         {
           "unit": "PH03",
