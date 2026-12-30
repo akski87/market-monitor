@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:16:36+00:00",
+  "generated_at": "2026-12-30T23:10:11+00:00",
   "buildings": [
     {
       "id": "beacon_hp",
@@ -102,6 +102,12 @@
         },
         {
           "unit": "A10-1",
+          "beds": 1,
+          "baths": 1.0,
+          "sqft": 854
+        },
+        {
+          "unit": "A10-2",
           "beds": 1,
           "baths": 1.0,
           "sqft": 854
