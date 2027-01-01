@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T19:04:58+00:00",
-  "as_of": "2026-12-31",
+  "generated_at": "2027-01-01T19:06:02+00:00",
+  "as_of": "2027-01-01",
   "buildings": [
     {
       "id": "park_place_101",
@@ -26,7 +26,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "by_type": {
         "1BR": {
           "count": 9,
@@ -900,6 +900,11 @@
           "date": "2026-12-31",
           "n": 10,
           "ne": 2805
+        },
+        {
+          "date": "2027-01-01",
+          "n": 10,
+          "ne": 2805
         }
       ]
     },
@@ -1143,7 +1148,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "by_type": {
         "1BR": {
           "count": 7,
@@ -2030,6 +2035,11 @@
           "date": "2026-12-31",
           "n": 20,
           "ne": 2812
+        },
+        {
+          "date": "2027-01-01",
+          "n": 20,
+          "ne": 2812
         }
       ]
     },
@@ -2057,44 +2067,44 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "by_type": {
         "1BR": {
           "count": 7,
-          "asking_avg": 3449,
+          "asking_avg": 3409,
           "net_avg": null,
           "sqft_avg": 817,
-          "asking_min": 3031,
-          "asking_max": 4317,
+          "asking_min": 2992,
+          "asking_max": 4271,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 50.87,
+          "asking_psf": 50.28,
           "net_psf": null,
           "psf_n": 7
         },
         "2BR": {
           "count": 17,
-          "asking_avg": 4681,
+          "asking_avg": 4660,
           "net_avg": null,
           "sqft_avg": 1190,
-          "asking_min": 3641,
-          "asking_max": 6654,
+          "asking_min": 3618,
+          "asking_max": 6630,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 47.13,
+          "asking_psf": 46.92,
           "net_psf": null,
           "psf_n": 17
         },
         "3BR": {
           "count": 4,
-          "asking_avg": 5468,
+          "asking_avg": 5428,
           "net_avg": null,
           "sqft_avg": 1510,
-          "asking_min": 5271,
-          "asking_max": 5801,
+          "asking_min": 5230,
+          "asking_max": 5760,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 43.46,
+          "asking_psf": 43.13,
           "net_psf": null,
           "psf_n": 4
         },
@@ -2962,6 +2972,11 @@
           "date": "2026-12-31",
           "n": 29,
           "ne": 4419
+        },
+        {
+          "date": "2027-01-01",
+          "n": 29,
+          "ne": 4392
         }
       ]
     },
@@ -2989,31 +3004,31 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "by_type": {
         "1BR": {
           "count": 6,
-          "asking_avg": 3473,
+          "asking_avg": 3466,
           "net_avg": null,
           "sqft_avg": 914,
-          "asking_min": 3164,
-          "asking_max": 3961,
+          "asking_min": 3157,
+          "asking_max": 3955,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 46.43,
+          "asking_psf": 46.34,
           "net_psf": null,
           "psf_n": 6
         },
         "2BR": {
           "count": 4,
-          "asking_avg": 5841,
+          "asking_avg": 5831,
           "net_avg": null,
           "sqft_avg": 1407,
-          "asking_min": 5270,
-          "asking_max": 6675,
+          "asking_min": 5260,
+          "asking_max": 6666,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 50.01,
+          "asking_psf": 49.93,
           "net_psf": null,
           "psf_n": 4
         }
@@ -3868,6 +3883,11 @@
           "date": "2026-12-31",
           "n": 10,
           "ne": 4420
+        },
+        {
+          "date": "2027-01-01",
+          "n": 10,
+          "ne": 4412
         }
       ]
     },
@@ -3974,31 +3994,31 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "by_type": {
         "1BR": {
           "count": 8,
-          "asking_avg": 3294,
+          "asking_avg": 3298,
           "net_avg": null,
           "sqft_avg": 770,
-          "asking_min": 3008,
-          "asking_max": 3569,
+          "asking_min": 3012,
+          "asking_max": 3572,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 51.66,
+          "asking_psf": 51.72,
           "net_psf": null,
           "psf_n": 8
         },
         "2BR": {
           "count": 11,
-          "asking_avg": 5079,
+          "asking_avg": 5075,
           "net_avg": null,
           "sqft_avg": 1200,
-          "asking_min": 4704,
-          "asking_max": 5611,
+          "asking_min": 4700,
+          "asking_max": 5607,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 51.08,
+          "asking_psf": 51.04,
           "net_psf": null,
           "psf_n": 11
         }
@@ -4853,6 +4873,11 @@
           "date": "2026-12-31",
           "n": 19,
           "ne": 4327
+        },
+        {
+          "date": "2027-01-01",
+          "n": 19,
+          "ne": 4327
         }
       ]
     },
@@ -5106,7 +5131,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "by_type": {
         "1BR": {
           "count": 6,
@@ -5980,6 +6005,11 @@
           "date": "2026-12-31",
           "n": 11,
           "ne": 3361
+        },
+        {
+          "date": "2027-01-01",
+          "n": 11,
+          "ne": 3361
         }
       ]
     },
@@ -6007,7 +6037,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "by_type": {
         "1BR": {
           "count": 8,
@@ -6015,23 +6045,23 @@
           "net_avg": null,
           "sqft_avg": 823,
           "asking_min": 2560,
-          "asking_max": 3102,
+          "asking_max": 3103,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 39.87,
+          "asking_psf": 39.88,
           "net_psf": null,
           "psf_n": 8
         },
         "2BR": {
           "count": 11,
-          "asking_avg": 3443,
+          "asking_avg": 3440,
           "net_avg": null,
           "sqft_avg": 1159,
-          "asking_min": 3181,
-          "asking_max": 3680,
+          "asking_min": 3175,
+          "asking_max": 3684,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 35.76,
+          "asking_psf": 35.72,
           "net_psf": null,
           "psf_n": 11
         }
@@ -6886,6 +6916,11 @@
           "date": "2026-12-31",
           "n": 19,
           "ne": 3135
+        },
+        {
+          "date": "2027-01-01",
+          "n": 19,
+          "ne": 3133
         }
       ]
     },
@@ -6913,7 +6948,7 @@
       "concession_pct": null,
       "conc_derived_pct": null,
       "submarket": "harbor-point",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "by_type": {
         "1BR": {
           "count": 4,
@@ -6930,27 +6965,27 @@
         },
         "2BR": {
           "count": 4,
-          "asking_avg": 6069,
+          "asking_avg": 6062,
           "net_avg": null,
           "sqft_avg": 1380,
-          "asking_min": 5293,
-          "asking_max": 6927,
+          "asking_min": 5286,
+          "asking_max": 6919,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 52.66,
+          "asking_psf": 52.6,
           "net_psf": null,
           "psf_n": 4
         },
         "Studio": {
           "count": 1,
-          "asking_avg": 3430,
+          "asking_avg": 3447,
           "net_avg": null,
           "sqft_avg": 761,
-          "asking_min": 3430,
-          "asking_max": 3430,
+          "asking_min": 3447,
+          "asking_max": 3447,
           "net_min": null,
           "net_max": null,
-          "asking_psf": 54.09,
+          "asking_psf": 54.35,
           "net_psf": null,
           "psf_n": 1
         }
@@ -7805,6 +7840,11 @@
           "date": "2026-12-31",
           "n": 9,
           "ne": 4705
+        },
+        {
+          "date": "2027-01-01",
+          "n": 9,
+          "ne": 4703
         }
       ]
     },
@@ -12729,6 +12769,31 @@
       "note": "Auto from daily ingest.",
       "all_asking": 3762.0,
       "all_net": null
+    },
+    {
+      "date": "2027-01-01",
+      "total_available": 127,
+      "by_type": {
+        "1BR": {
+          "asking": 2995.0,
+          "net": null
+        },
+        "2BR": {
+          "asking": 4507.0,
+          "net": null
+        },
+        "3BR": {
+          "asking": 5312.0,
+          "net": null
+        },
+        "Studio": {
+          "asking": 2458.0,
+          "net": null
+        }
+      },
+      "note": "Auto from daily ingest.",
+      "all_asking": 3755.0,
+      "all_net": null
     }
   ],
   "unit_mix": [],
@@ -12763,15 +12828,15 @@
     }
   ],
   "data_quality": {
-    "checked_at": "2026-12-31T19:04:58+00:00",
+    "checked_at": "2027-01-01T19:06:02+00:00",
     "errors": [],
     "warnings": [
-      "Beacon Harbor Point: no listings captured on 2026-12-31 (last seen 2026-07-13) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Harbor Landing: no listings captured on 2026-12-31 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "111 Harbor Point: no listings captured on 2026-12-31 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Postmark: no listings captured on 2026-12-31 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "The Key at Yale & Towne: no listings captured on 2026-12-31 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-      "Vault: no listings captured on 2026-12-31 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log)."
+      "Beacon Harbor Point: no listings captured on 2027-01-01 (last seen 2026-07-13) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Harbor Landing: no listings captured on 2027-01-01 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "111 Harbor Point: no listings captured on 2027-01-01 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Postmark: no listings captured on 2027-01-01 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "The Key at Yale & Towne: no listings captured on 2027-01-01 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+      "Vault: no listings captured on 2027-01-01 (last seen 2026-08-17) \u2014 excluded from current averages; site may have been unreachable or empty (check the Actions log)."
     ],
     "quarantined_units": 0,
     "policy": "Units failing hard invariants (net > asking, implausible rents) are excluded from every average and listed as errors."
